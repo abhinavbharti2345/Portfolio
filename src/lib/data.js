@@ -44,15 +44,6 @@ export const projects = [
     }
   },
   {
-    id: 'zerix',
-    name: 'Zerix',
-    tagline: 'Local AI assistant for offline automation',
-    description:
-      'A privacy-first assistant that runs workflows on-device. Built for repeatable automations, quick commands, and calm defaults—no cloud required for the core loop.',
-    stack: ['Python', 'FastAPI', 'Electron', 'SQLite', 'LLM tooling'],
-    accent: 'from-blue-500/22 to-cyan-500/12',
-  },
-  {
     id: 'cage-game',
     name: 'Cage Game',
     tagline: 'Collaborative 2D game experience',
@@ -73,15 +64,6 @@ export const projects = [
     liveUrl: 'https://daily-motivation-dashboard-two.vercel.app/',
     ctaLabel: 'Open Dashboard',
     accent: 'from-blue-500/20 to-sky-500/10',
-  },
-  {
-    id: 'task-tracker',
-    name: 'Task Tracker',
-    tagline: 'Fast capture, clear prioritization',
-    description:
-      'Opinionated task flow: capture in seconds, triage with keyboard-first UX, and stay in flow with subtle motion—not clutter.',
-    stack: ['React', 'Zustand', 'REST', 'Auth'],
-    accent: 'from-sky-500/18 to-blue-500/12',
   },
 ]
 

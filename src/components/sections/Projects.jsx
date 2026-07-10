@@ -5,10 +5,10 @@ import { projects } from '../../lib/data'
 import { SECTION_IDS } from '../../lib/constants'
 import { modalBackdrop, modalPanel } from '../../animations/motionVariants'
 
-function ProjectCard({ project, onOpen }) {
+function ProjectCard({ project, onOpen, featured }) {
   return (
     <Card
-      className={`cursor-pointer border border-white/8 bg-[#1f2937]/78 p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8`}
+      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#1f2937]/90 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#1f2937]/78'} p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8 overflow-hidden`}
       whileHover={{
         y: -6,
         boxShadow:
@@ -31,8 +31,8 @@ function ProjectCard({ project, onOpen }) {
       />
       <div className="relative flex flex-col gap-4">
         <div>
-          <h3 className="text-xl font-semibold tracking-tight text-[var(--text-strong)]">{project.name}</h3>
-          <p className="readable-copy mt-2 text-sm">{project.tagline}</p>
+          <h3 className={`${featured ? 'text-2xl sm:text-3xl' : 'text-xl'} font-semibold tracking-tight text-[var(--text-strong)] group-hover:text-white transition-colors duration-300`}>{project.name}</h3>
+          <p className={`readable-copy ${featured ? 'mt-3 text-base text-[var(--section-accent-soft)]' : 'mt-2 text-sm'}`}>{project.tagline}</p>
         </div>
         <ul className="flex flex-wrap gap-2">
           {project.stack.map((t) => (
@@ -86,7 +86,7 @@ function ProjectsComponent() {
 
         <div className="perspective-[1400px] mt-14 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-2">
           {list.map((p) => (
-            <MemoProjectCard key={p.id} project={p} onOpen={setActive} />
+            <MemoProjectCard key={p.id} project={p} onOpen={setActive} featured={p.id === 'synaptiq'} />
           ))}
         </div>
       </div>

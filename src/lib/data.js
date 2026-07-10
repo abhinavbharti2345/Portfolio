@@ -67,24 +67,37 @@ export const projects = [
   },
 ]
 
-export const languages = [
-  { name: 'JavaScript', level: 92 },
-  { name: 'Java', level: 78 },
-  { name: 'Python', level: 85 },
+export const techCategories = [
+  {
+    name: 'Frontend',
+    techs: ['React', 'TypeScript', 'JavaScript'],
+  },
+  {
+    name: 'Backend',
+    techs: ['Node.js', 'Express', 'Python', 'Java'],
+  },
+  {
+    name: 'AI & Data',
+    techs: ['LLMs', 'AI Agents', 'PostgreSQL'],
+  },
+  {
+    name: 'Infrastructure',
+    techs: ['Docker', 'Linux', 'Self-hosting', 'Git'],
+  },
 ]
 
-export const highlights = [
+export const expertise = [
   {
-    title: 'UI/UX Design',
-    detail: 'Systems thinking, typography, and motion as UX—not decoration.',
+    title: 'AI Engineering',
+    detail: 'Integrating multiple LLM providers, building intelligent agents, and crafting persistent AI memory workflows.',
   },
   {
     title: 'Frontend Engineering',
-    detail: 'Performance budgets, accessible components, resilient state.',
+    detail: 'Designing responsive glassmorphic UIs with React and TypeScript, focusing on performance and calm interaction.',
   },
   {
-    title: 'Full Stack Development',
-    detail: 'APIs, persistence, and shipping end-to-end with taste.',
+    title: 'Backend & Infrastructure',
+    detail: 'Architecting scalable Node.js APIs, designing PostgreSQL schemas, and managing self-hosted Docker deployments.',
   },
 ]
 

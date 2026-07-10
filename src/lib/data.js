@@ -14,14 +14,34 @@ export const aboutCopy = {
 export const projects = [
   {
     id: 'synaptiq',
-    name: 'Synaptiq (PLIS)',
-    tagline: 'AI-powered student productivity system',
-    description:
-      'An intelligent workspace that helps students plan, focus, and reflect. Combines scheduling, nudges, and lightweight analytics to keep momentum without feeling noisy.',
-    stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'OpenAI API'],
-    liveUrl: 'https://synaptiq-eta.vercel.app/',
-    ctaLabel: 'Open Synaptiq',
+    name: 'Synaptiq',
+    tagline: 'Personal Learning Intelligence System',
+    description: 'AI-first Personal Learning Intelligence System that combines planning, productivity, memory, discussions, and intelligent workflows into one unified platform.',
+    stack: ['React', 'TypeScript', 'Node.js', 'Docker', 'Self Hosted', 'AI Agents', 'PostgreSQL'],
+    liveUrl: 'https://plis.in',
+    ctaLabel: 'Explore Project →',
     accent: 'from-sky-500/22 to-cyan-500/10',
+    extendedDetails: {
+      features: [
+        'AI Planner & Smart task management',
+        'Persistent AI memory & Skill Tree system',
+        'Real-time discussions & AI Notes',
+        'Multiple AI assistants & Learning dashboard',
+        'Modern glass UI & Responsive design'
+      ],
+      architecture: 'The application has evolved from a cloud-dependent prototype into a modern self-hosted platform. Highlights include a custom scalable backend, PostgreSQL database, Dockerized deployment, modern API architecture, and highly modular components.',
+      ai: 'Supports multiple LLM providers through a unified AI layer, enabling future expansion without changing the application architecture.',
+      highlights: [
+        { icon: '🤖', title: 'AI-first Architecture' },
+        { icon: '🧠', title: 'Persistent Memory' },
+        { icon: '💬', title: 'Real-time Discussions' },
+        { icon: '📅', title: 'Intelligent Planner' },
+        { icon: '🗺️', title: 'Skill Tree Learning' },
+        { icon: '⚡', title: 'Self Hosted' },
+        { icon: '🐳', title: 'Docker Deployment' },
+        { icon: '📱', title: 'Fully Responsive UI' }
+      ]
+    }
   },
   {
     id: 'zerix',

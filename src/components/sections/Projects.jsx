@@ -10,9 +10,9 @@ function ProjectCard({ project, onOpen }) {
     <Card
       className={`cursor-pointer border border-white/8 bg-[#1f2937]/78 p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8`}
       whileHover={{
-        y: -4,
+        y: -6,
         boxShadow:
-          '0 14px 32px rgba(0,0,0,0.3), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.28)',
+          '0 20px 40px rgba(0,0,0,0.4), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.4)',
       }}
       whileTap={{ scale: 0.99 }}
       onClick={() => onOpen(project)}
@@ -107,7 +107,7 @@ function ProjectsComponent() {
               role="dialog"
               aria-modal="true"
               aria-labelledby="project-title"
-              className="relative z-[61] w-full max-w-lg rounded-3xl glass-strong p-6 shadow-[0_20px_52px_rgba(0,0,0,0.4)] sm:p-8"
+              className="relative z-[61] flex w-full max-w-2xl max-h-[90vh] flex-col rounded-3xl glass-strong p-6 shadow-[0_24px_64px_rgba(0,0,0,0.5)] sm:p-8"
               variants={modalPanel}
               initial="hidden"
               animate="show"
@@ -118,36 +118,75 @@ function ProjectsComponent() {
               <button
                 type="button"
                 onClick={close}
-                className="absolute right-4 top-4 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-300 transition hover:border-white/20 hover:text-white"
+                className="absolute right-4 top-4 z-10 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-zinc-300 transition hover:border-white/20 hover:text-white backdrop-blur-md"
               >
                 Close
               </button>
-              <p className="section-kicker text-xs font-medium uppercase tracking-[0.22em]">Case study</p>
-              <h3 id="project-title" className="mt-3 text-2xl font-semibold text-[var(--text-strong)]">
-                {active.name}
-              </h3>
-              <p className="readable-copy mt-2 text-sm">{active.tagline}</p>
-              <p className="mt-5 text-sm leading-relaxed text-zinc-200">{active.description}</p>
-              <div className="mt-6 flex flex-wrap gap-2">
-                {active.stack.map((t) => (
-                  <span
-                    key={t}
-                    className="rounded-full border border-white/10 bg-black/35 px-3 py-1 text-[11px] font-medium text-zinc-300"
+              
+              <div className="overflow-y-auto pr-2 pb-2">
+                <p className="section-kicker text-xs font-medium uppercase tracking-[0.22em]">Case study</p>
+                <h3 id="project-title" className="mt-3 text-3xl font-semibold tracking-tight text-[var(--text-strong)]">
+                  {active.name}
+                </h3>
+                <p className="readable-copy mt-2 text-sm text-[var(--section-accent-soft)]">{active.tagline}</p>
+                
+                {active.extendedDetails ? (
+                  <div className="mt-8 space-y-8 text-sm leading-relaxed text-zinc-200">
+                    <p className="text-[15px] leading-relaxed text-zinc-300">{active.description}</p>
+                    
+                    <div className="space-y-4">
+                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Core Features</h4>
+                      <ul className="list-disc pl-5 space-y-2 text-[15px] text-zinc-300 marker:text-zinc-600">
+                        {active.extendedDetails.features.map(f => <li key={f}>{f}</li>)}
+                      </ul>
+                    </div>
+                    
+                    <div className="space-y-4 pt-2">
+                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Architecture</h4>
+                      <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.architecture}</p>
+                    </div>
+
+                    <div className="space-y-4 pt-2">
+                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">AI Integration</h4>
+                      <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.ai}</p>
+                    </div>
+
+                    {active.extendedDetails.highlights && (
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 pb-2">
+                        {active.extendedDetails.highlights.map(h => (
+                          <div key={h.title} className="bg-white/[0.03] border border-white/[0.08] rounded-xl p-4 flex items-center gap-3.5 transition-colors duration-300 hover:bg-white/[0.06] hover:border-white/[0.15]">
+                            <span className="text-xl">{h.icon}</span>
+                            <span className="text-sm font-medium tracking-tight text-zinc-200">{h.title}</span>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                ) : (
+                  <p className="mt-5 text-sm leading-relaxed text-zinc-200">{active.description}</p>
+                )}
+
+                <div className="mt-8 flex flex-wrap gap-2">
+                  {active.stack.map((t) => (
+                    <span
+                      key={t}
+                      className="rounded-full border border-white/10 bg-black/35 px-3 py-1 text-[11px] font-medium text-zinc-300"
+                    >
+                      {t}
+                    </span>
+                  ))}
+                </div>
+                {active.liveUrl ? (
+                  <a
+                    href={active.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-8 inline-flex items-center rounded-full border border-white/12 bg-white/6 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[var(--text-strong)] transition duration-300 hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:bg-[rgb(var(--section-accent-rgb)/0.14)] hover:shadow-[0_0_20px_rgb(var(--section-accent-rgb)/0.2)]"
                   >
-                    {t}
-                  </span>
-                ))}
+                    {active.ctaLabel || 'Open Live Site'}
+                  </a>
+                ) : null}
               </div>
-              {active.liveUrl ? (
-                <a
-                  href={active.liveUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-6 inline-flex items-center rounded-full border border-white/12 bg-white/6 px-4 py-2 text-xs font-medium uppercase tracking-[0.14em] text-[var(--text-strong)] transition duration-300 hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:bg-[rgb(var(--section-accent-rgb)/0.14)]"
-                >
-                  {active.ctaLabel || 'Open Live Site'}
-                </a>
-              ) : null}
             </motion.div>
           </motion.div>
         ) : null}

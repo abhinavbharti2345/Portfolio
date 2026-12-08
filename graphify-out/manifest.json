@@ -108,10 +108,10 @@
     "semantic_hash": ""
   },
   "src/components/sections/About.jsx": {
-    "mtime": 1783672387.4258676,
-    "seen": 1796719230.3749406,
-    "ast_hash": "44fa74aeb34a120495f8963e3bb94de7",
-    "semantic_hash": "44fa74aeb34a120495f8963e3bb94de7"
+    "mtime": 1796720642.7686038,
+    "seen": 1796720646.9522917,
+    "ast_hash": "7a6fac7cbdbf576f68969d4eda22e956",
+    "semantic_hash": ""
   },
   "src/components/sections/Contact.jsx": {
     "mtime": 1796720296.8333466,

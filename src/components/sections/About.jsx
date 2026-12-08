@@ -16,7 +16,7 @@ function AboutComponent() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-12%' }}
-          className="about-panel grid min-h-[62vh] w-full gap-10 p-8 sm:p-10 lg:grid-cols-[1fr_1.1fr] lg:items-start lg:gap-12 lg:p-12"
+          className="about-panel grid w-full gap-10 p-8 sm:p-12 lg:grid-cols-2 lg:items-center lg:gap-14 lg:p-14"
         >
           <motion.div variants={fadeSlide}>
             <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">About</p>

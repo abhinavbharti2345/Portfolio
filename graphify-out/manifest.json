@@ -36,10 +36,10 @@
     "semantic_hash": "41fc9e4e8087be8856d415bd0c93ad21"
   },
   "src/App.jsx": {
-    "mtime": 1783672387.4080732,
-    "seen": 1796719230.3749275,
-    "ast_hash": "7ae16367aa409c72952091d77fa94623",
-    "semantic_hash": "7ae16367aa409c72952091d77fa94623"
+    "mtime": 1796724648.8668723,
+    "seen": 1796724652.6658757,
+    "ast_hash": "9137a0bbaf46d7e02d3624a865defac8",
+    "semantic_hash": ""
   },
   "src/animations/disintegration.js": {
     "mtime": 1783672387.4080732,
@@ -168,10 +168,10 @@
     "semantic_hash": "51ab5b1a43d0eb82f89abab8c8879e8c"
   },
   "src/hooks/useCursor.js": {
-    "mtime": 1783672387.428897,
-    "seen": 1796719230.3749514,
-    "ast_hash": "bb9eae154505e29d9167ee38349f31ba",
-    "semantic_hash": "bb9eae154505e29d9167ee38349f31ba"
+    "mtime": 1796724648.771792,
+    "seen": 1796724652.6658938,
+    "ast_hash": "f9fe2a492b6a06783d2629b1cdb2b80a",
+    "semantic_hash": ""
   },
   "src/hooks/useScroll.js": {
     "mtime": 1783672387.4298956,

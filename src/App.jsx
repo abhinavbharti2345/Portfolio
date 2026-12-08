@@ -48,7 +48,8 @@ export default function App() {
       {enabled ? (
         <div
           ref={followerRef}
-          className="pointer-events-none fixed left-0 top-0 z-[100] h-9 w-9 rounded-full border border-white/15 bg-white/[0.07] shadow-[0_0_48px_rgb(var(--section-accent-rgb)/0.42)] backdrop-blur-[2px] will-change-transform"
+          style={{ opacity: 0 }}
+          className="pointer-events-none fixed left-0 top-0 z-[100] h-8 w-8 rounded-full border border-white/18 bg-white/[0.06] shadow-[0_0_24px_rgb(var(--section-accent-rgb)/0.34)] transition-opacity duration-200 will-change-transform"
           aria-hidden
         />
       ) : null}

@@ -36,12 +36,12 @@ function HobbiesComponent() {
   return (
     <section
       id={SECTION_IDS.hobbies}
-      className="theme-hobbies relative flex min-h-0 items-center px-4 py-16 sm:min-h-[100svh] sm:px-8 sm:py-[var(--spacing-section)]"
+      className="theme-hobbies relative flex min-h-0 items-center px-4 py-14 sm:min-h-[100svh] sm:px-8 sm:py-[var(--spacing-section)]"
     >
       <div className="mx-auto w-full max-w-6xl">
-        <div data-reveal className="section-shell w-full p-6 sm:p-8">
+        <div data-reveal className="section-shell w-full p-5 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Beyond the code</p>
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
+          <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[var(--text-strong)] sm:mt-4 sm:text-4xl lg:text-5xl">
             Personality & play
           </h2>
         </div>
@@ -52,27 +52,29 @@ function HobbiesComponent() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-10%' }}
-          className="mt-10 grid items-stretch gap-5 sm:mt-12 md:grid-cols-3"
+          className="mt-6 grid items-stretch gap-4 sm:mt-12 sm:gap-5 md:grid-cols-3"
         >
           {hobbies.map((h) => (
             <motion.article
               key={h.title}
               variants={fadeSlide}
               whileHover={{ y: -6 }}
-              className="glass flex h-full flex-col gap-4 rounded-3xl p-5 transition-colors duration-300 hover:bg-[radial-gradient(110%_85%_at_20%_10%,rgb(var(--section-accent-rgb)/0.14),rgba(5,5,6,0.55)_68%,transparent_100%)] sm:p-6"
+              className="glass flex h-full flex-col gap-3 rounded-3xl p-5 transition-colors duration-300 hover:bg-[radial-gradient(110%_85%_at_20%_10%,rgb(var(--section-accent-rgb)/0.14),rgba(5,5,6,0.55)_68%,transparent_100%)] sm:gap-4 sm:p-6"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/5">
-                <Icon name={h.icon} />
+              <div className="flex items-center gap-3 sm:flex-col sm:items-start sm:gap-4">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-white/5 sm:h-11 sm:w-11">
+                  <Icon name={h.icon} />
+                </div>
+                <h3 className="text-base font-semibold text-[var(--text-strong)] sm:text-lg">{h.title}</h3>
               </div>
-              <h3 className="text-lg font-semibold text-[var(--text-strong)]">{h.title}</h3>
-              <p className="readable-copy text-sm leading-relaxed">{h.copy}</p>
+              <p className="readable-copy text-xs leading-relaxed sm:text-sm">{h.copy}</p>
 
               {h.into?.length ? (
-                <div className="border-t border-white/10 pt-4">
-                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                <div className="border-t border-white/10 pt-3 sm:pt-4">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)] sm:text-xs">
                     Into
                   </p>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                  <p className="mt-1.5 text-xs leading-relaxed text-[var(--text-soft)] sm:mt-2 sm:text-sm">
                     {h.into.join(' • ')}
                   </p>
                 </div>

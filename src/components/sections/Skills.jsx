@@ -21,20 +21,20 @@ function SkillsComponent() {
   return (
     <section
       id={SECTION_IDS.skills}
-      className="theme-skills relative px-4 py-[var(--spacing-section)] sm:px-8"
+      className="theme-skills relative px-4 py-14 sm:px-8 sm:py-[var(--spacing-section)]"
     >
       <div className="mx-auto max-w-6xl">
-        <div data-reveal className="section-shell w-full p-6 sm:p-8">
+        <div data-reveal className="section-shell w-full p-5 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Expertise</p>
-          <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
+          <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[var(--text-strong)] sm:mt-4 sm:text-4xl lg:text-5xl">
             Full-Stack AI Engineering
           </h2>
-          <p className="readable-copy mt-4 text-sm sm:text-base">
+          <p className="readable-copy mt-3 text-sm sm:mt-4 sm:text-base">
             Designing, engineering, and deploying scalable AI-powered products end-to-end.
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 sm:mt-14 sm:gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-10">
+        <div className="mt-6 grid gap-5 sm:mt-14 sm:gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-10">
           <motion.div
             variants={staggerContainer}
             initial="hidden"
@@ -57,7 +57,22 @@ function SkillsComponent() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: '-12%' }}
-            className="grid gap-4 md:grid-cols-3 lg:flex lg:h-full lg:flex-col"
+            className="glass divide-y divide-white/8 rounded-3xl p-5 sm:hidden"
+          >
+            {expertise.map((exp) => (
+              <motion.div key={exp.title} variants={fadeSlide} className="py-4 first:pt-0 last:pb-0">
+                <h3 className="text-base font-semibold text-[var(--text-strong)]">{exp.title}</h3>
+                <p className="readable-copy mt-1.5 text-xs leading-relaxed">{exp.detail}</p>
+              </motion.div>
+            ))}
+          </motion.div>
+
+          <motion.div
+            variants={staggerContainer}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, margin: '-12%' }}
+            className="hidden gap-4 sm:grid md:grid-cols-3 lg:flex lg:h-full lg:flex-col"
           >
             {expertise.map((exp) => (
               <motion.div

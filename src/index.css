@@ -134,10 +134,13 @@
 @layer utilities {
   .glass {
     position: relative;
+    overflow: hidden;
     border-radius: 1.5rem;
     background:
-      radial-gradient(75% 65% at 30% 42%, rgb(var(--section-accent-rgb) / 0.12), transparent 100%),
-      radial-gradient(85% 80% at 50% 50%, rgb(5 5 6 / 0.52) 35%, transparent 100%);
+      radial-gradient(90% 80% at 22% 18%, rgb(var(--section-accent-rgb) / 0.1), transparent 72%),
+      linear-gradient(165deg, rgb(20 20 24 / 0.32), rgb(10 10 13 / 0.12));
+    -webkit-mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
+    mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
   }
 
   .glass-strong {
@@ -162,18 +165,24 @@
 
   .section-shell {
     position: relative;
+    overflow: hidden;
     border-radius: 1.5rem;
     background:
-      radial-gradient(70% 70% at 28% 50%, rgb(var(--section-accent-rgb) / 0.12), transparent 100%),
-      radial-gradient(85% 85% at 50% 50%, rgb(5 5 6 / 0.52) 35%, transparent 100%);
+      radial-gradient(85% 80% at 20% 25%, rgb(var(--section-accent-rgb) / 0.1), transparent 72%),
+      linear-gradient(165deg, rgb(20 20 24 / 0.32), rgb(10 10 13 / 0.12));
+    -webkit-mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
+    mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
   }
 
   .about-panel {
     position: relative;
+    overflow: hidden;
     border-radius: 1.5rem;
     background:
-      radial-gradient(68% 68% at 24% 48%, rgb(var(--section-accent-rgb) / 0.15), transparent 100%),
-      radial-gradient(88% 85% at 50% 50%, rgb(5 5 6 / 0.54) 35%, transparent 100%);
+      radial-gradient(85% 80% at 18% 25%, rgb(var(--section-accent-rgb) / 0.12), transparent 72%),
+      linear-gradient(165deg, rgb(22 22 26 / 0.34), rgb(10 10 13 / 0.14));
+    -webkit-mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
+    mask-image: radial-gradient(ellipse 98% 96% at 50% 50%, black 76%, transparent 100%);
   }
 
   .section-kicker {

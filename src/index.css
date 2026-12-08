@@ -236,14 +236,16 @@
 @media (orientation: landscape) and (max-height: 860px) {
   .hero-inner {
     display: grid;
-    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
     align-items: center;
     gap: 1.5rem;
-    padding-top: 5.25rem;
+    padding-top: 4.5rem;
     padding-bottom: 0;
   }
 
   .hero-copy {
+    align-self: start;
+    padding-top: 1.5rem;
     text-align: left;
     margin-left: 0;
     margin-right: 0;
@@ -263,12 +265,12 @@
 
   .hero-portrait-wrap {
     width: 100%;
-    max-width: 680px;
-    margin-bottom: -1.5rem;
+    max-width: 780px;
+    margin-bottom: -2rem;
   }
 
   .hero-portrait-img {
-    max-height: calc(100dvh - 3.25rem);
+    max-height: calc(100dvh - 2rem);
     width: 100%;
   }
 

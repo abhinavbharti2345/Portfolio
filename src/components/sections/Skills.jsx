@@ -1,4 +1,4 @@
-import { memo } from 'react'
+import { memo, useState } from 'react'
 import { motion } from 'framer-motion'
 import { techCategories, expertise } from '../../lib/data'
 import { SECTION_IDS } from '../../lib/constants'
@@ -18,6 +18,8 @@ function TechCategory({ category }) {
 }
 
 function SkillsComponent() {
+  const [mobileTab, setMobileTab] = useState('technologies')
+
   return (
     <section
       id={SECTION_IDS.skills}
@@ -34,7 +36,56 @@ function SkillsComponent() {
           </p>
         </div>
 
-        <div className="mt-6 grid gap-5 sm:mt-14 sm:gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-10">
+        <div className="mt-5 flex gap-2 sm:hidden" role="tablist" aria-label="Skills view">
+          {[
+            { id: 'technologies', label: 'Technologies' },
+            { id: 'expertise', label: 'Expertise' },
+          ].map((tab) => {
+            const isActive = mobileTab === tab.id
+            return (
+              <button
+                key={tab.id}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                onClick={() => setMobileTab(tab.id)}
+                className={`flex-1 rounded-2xl px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.16em] transition-all ${
+                  isActive
+                    ? 'bg-[radial-gradient(closest-side,rgb(var(--section-accent-rgb)/0.22),rgb(var(--section-accent-rgb)/0.06))] text-[var(--text-strong)] shadow-[0_0_18px_rgb(var(--section-accent-rgb)/0.2)]'
+                    : 'bg-white/[0.03] text-[var(--text-muted)] hover:text-[var(--text-soft)]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            )
+          })}
+        </div>
+
+        <div className="mt-4 sm:hidden">
+          {mobileTab === 'technologies' ? (
+            <div className="glass divide-y divide-white/8 rounded-3xl p-5">
+              {techCategories.map((category) => (
+                <div key={category.name} className="py-4 first:pt-0 last:pb-0">
+                  <TechCategory category={category} />
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="space-y-3">
+              {expertise.map((exp) => (
+                <div
+                  key={exp.title}
+                  className="rounded-3xl bg-[radial-gradient(110%_85%_at_18%_20%,rgb(var(--section-accent-rgb)/0.09),rgba(5,5,6,0.48)_65%,transparent_100%)] p-5"
+                >
+                  <h3 className="text-base font-semibold text-[var(--text-strong)]">{exp.title}</h3>
+                  <p className="readable-copy mt-2 text-xs leading-relaxed">{exp.detail}</p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div className="mt-14 hidden gap-8 sm:grid lg:grid-cols-2 lg:items-stretch lg:gap-10">
           <motion.div
             variants={staggerContainer}
             initial="hidden"
@@ -57,22 +108,7 @@ function SkillsComponent() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: '-12%' }}
-            className="glass divide-y divide-white/8 rounded-3xl p-5 sm:hidden"
-          >
-            {expertise.map((exp) => (
-              <motion.div key={exp.title} variants={fadeSlide} className="py-4 first:pt-0 last:pb-0">
-                <h3 className="text-base font-semibold text-[var(--text-strong)]">{exp.title}</h3>
-                <p className="readable-copy mt-1.5 text-xs leading-relaxed">{exp.detail}</p>
-              </motion.div>
-            ))}
-          </motion.div>
-
-          <motion.div
-            variants={staggerContainer}
-            initial="hidden"
-            whileInView="show"
-            viewport={{ once: true, margin: '-12%' }}
-            className="hidden gap-4 sm:grid md:grid-cols-3 lg:flex lg:h-full lg:flex-col"
+            className="grid gap-4 md:grid-cols-3 lg:flex lg:h-full lg:flex-col"
           >
             {expertise.map((exp) => (
               <motion.div

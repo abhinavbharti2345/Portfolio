@@ -6,15 +6,13 @@ import { fadeSlide, staggerContainer } from '../../animations/motionVariants'
 
 function TechCategory({ category }) {
   return (
-    <div className="space-y-4">
-      <h4 className="text-[13px] font-medium text-zinc-300">{category.name}</h4>
-      <div className="flex flex-wrap gap-2">
-        {category.techs.map(tech => (
-          <span key={tech} className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-[11px] font-medium tracking-wider uppercase text-zinc-400">
-            {tech}
-          </span>
-        ))}
-      </div>
+    <div className="py-4 first:pt-0 last:pb-0">
+      <h4 className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+        {category.name}
+      </h4>
+      <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+        {category.techs.join(' • ')}
+      </p>
     </div>
   )
 }
@@ -26,7 +24,7 @@ function SkillsComponent() {
       className="theme-skills relative px-4 py-[var(--spacing-section)] sm:px-8"
     >
       <div className="mx-auto max-w-6xl">
-        <div data-reveal className="section-shell max-w-2xl p-6 sm:p-8">
+        <div data-reveal className="section-shell w-full p-6 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Expertise</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
             Full-Stack AI Engineering
@@ -42,12 +40,12 @@ function SkillsComponent() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: '-12%' }}
-            className="glass flex h-full flex-col justify-between rounded-3xl p-5 sm:p-8"
+            className="glass flex h-full flex-col rounded-3xl p-5 sm:p-8"
           >
             <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-zinc-400">Technologies</h3>
-            <div className="mt-6 space-y-6 sm:mt-7">
+            <div className="mt-6 divide-y divide-white/8 sm:mt-7">
               {techCategories.map((category) => (
-                <motion.div key={category.name} variants={fadeSlide}>
+                <motion.div key={category.name} variants={fadeSlide} className="py-4 first:pt-0 last:pb-0">
                   <TechCategory category={category} />
                 </motion.div>
               ))}

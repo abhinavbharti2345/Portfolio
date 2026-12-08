@@ -85,7 +85,7 @@
       "file_type": "code",
       "norm_label": "skillscomponent()",
       "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L22"
+      "source_location": "L20"
     },
     {
       "id": "src_components_sections_skills_techcategory",
@@ -704,7 +704,7 @@
       "file_type": "code",
       "norm_label": "skills",
       "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L82"
+      "source_location": "L80"
     },
     {
       "id": "src_components_ui_card",
@@ -4601,7 +4601,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L82",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -4983,7 +4983,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L82",
+      "source_location": "L80",
       "weight": 1.0
     },
     {
@@ -5084,5 +5084,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "92ae4d3b6eab35d3dc90468bdd39a1b12f95576e"
+  "built_at_commit": "8159de12d34004a588805eb225e96f989f3eb70b"
 }

@@ -133,17 +133,17 @@ function NavbarComponent() {
               <li key={l.id}>
                 <a
                   href={`#${l.id}`}
-                  className={`group relative rounded-full px-3.5 py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
+                  className={`group relative isolate rounded-full px-3.5 py-2 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
                     isActive ? 'text-[var(--text-strong)]' : 'text-[var(--text-muted)] hover:text-[var(--text-soft)]'
                   }`}
                 >
-                  {l.label}
+                  <span className="relative z-10">{l.label}</span>
                   {!isActive ? (
-                    <span className="pointer-events-none absolute inset-x-3 bottom-1.5 z-0 h-px origin-center scale-x-0 bg-gradient-to-r from-transparent via-[rgb(var(--section-accent-rgb))] to-transparent opacity-0 transition-all duration-300 group-hover:scale-x-100 group-hover:opacity-100" />
+                    <span className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[rgb(var(--section-accent-rgb)/0.08)] opacity-0 shadow-[0_0_16px_rgb(var(--section-accent-rgb)/0.18)] transition-opacity duration-300 group-hover:opacity-100" />
                   ) : (
                     <motion.span
-                      layoutId="nav-active-line"
-                      className="absolute inset-x-2 bottom-1.5 z-0 h-[2px] rounded-full bg-[rgb(var(--section-accent-rgb))] shadow-[0_0_16px_rgb(var(--section-accent-rgb)/0.52)]"
+                      layoutId="nav-active-glow"
+                      className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[rgb(var(--section-accent-rgb)/0.14)] shadow-[0_0_22px_rgb(var(--section-accent-rgb)/0.34),0_0_0_1px_rgb(var(--section-accent-rgb)/0.26)_inset]"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}

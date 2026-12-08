@@ -224,7 +224,7 @@ export const Hero = memo(
                   className="pointer-events-none absolute left-1/2 top-[14%] z-0 h-[min(36vw,200px)] w-[min(66%,300px)] -translate-x-1/2 rounded-full bg-[rgba(209,179,139,0.11)] blur-3xl"
                 />
 
-                <div className="relative z-10 [mask-image:linear-gradient(to_bottom,black_0%,black_78%,transparent_100%)] [-webkit-mask-image:linear-gradient(to_bottom,black_0%,black_78%,transparent_100%)]">
+                <div className="relative z-10 [mask-image:linear-gradient(to_bottom,black_0%,black_58%,rgba(0,0,0,0.4)_80%,transparent_98%)] [-webkit-mask-image:linear-gradient(to_bottom,black_0%,black_58%,rgba(0,0,0,0.4)_80%,transparent_98%)]">
                   <motion.div
                     animate={reduced ? undefined : { y: [0, -6, 0] }}
                     transition={

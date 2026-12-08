@@ -236,7 +236,7 @@
 @media (orientation: landscape) and (max-height: 860px) {
   .hero-inner {
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
     align-items: center;
     gap: 1.5rem;
     padding-top: 5.25rem;
@@ -263,13 +263,13 @@
 
   .hero-portrait-wrap {
     width: 100%;
-    max-width: 520px;
-    margin-bottom: -0.75rem;
+    max-width: 680px;
+    margin-bottom: -1.5rem;
   }
 
   .hero-portrait-img {
-    max-height: calc(100dvh - 5.25rem);
-    width: auto;
+    max-height: calc(100dvh - 3.25rem);
+    width: 100%;
   }
 
   .hero-scroll-cue {

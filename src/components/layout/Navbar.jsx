@@ -10,8 +10,6 @@ const links = [
   { id: SECTION_IDS.contact, label: 'Connect' },
 ]
 
-const navIds = ['top', ...links.map((l) => l.id)]
-
 function NavbarComponent() {
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('top')
@@ -41,35 +39,63 @@ function NavbarComponent() {
   }, [])
 
   useEffect(() => {
-    const onScroll = () => {
+    let rafId = 0
+
+    const updateActive = () => {
+      rafId = 0
       const y = window.scrollY
       setScrolled(y > 20)
-      if (y < 96) setActive('top')
+
+      if (y < 96) {
+        setActive('top')
+        return
+      }
+
+      const elements = links
+        .map((l) => document.getElementById(l.id))
+        .filter((el) => el instanceof HTMLElement)
+
+      if (elements.length === 0) return
+
+      const atBottom =
+        window.innerHeight + y >= document.documentElement.scrollHeight - 24
+      if (atBottom) {
+        setActive(elements[elements.length - 1].id)
+        return
+      }
+
+      const anchorY = window.innerHeight * 0.38
+      let current = elements[0].id
+
+      for (const el of elements) {
+        const rect = el.getBoundingClientRect()
+        if (rect.top <= anchorY) {
+          current = el.id
+        }
+        if (rect.top <= anchorY && rect.bottom > anchorY) {
+          current = el.id
+          break
+        }
+      }
+
+      setActive(current)
     }
-    onScroll()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
-  }, [])
 
-  useEffect(() => {
-    const elements = navIds
-      .map((id) => document.getElementById(id))
-      .filter((el) => el instanceof HTMLElement)
+    const onScrollOrResize = () => {
+      if (!rafId) {
+        rafId = window.requestAnimationFrame(updateActive)
+      }
+    }
 
-    if (elements.length === 0) return undefined
+    updateActive()
+    window.addEventListener('scroll', onScrollOrResize, { passive: true })
+    window.addEventListener('resize', onScrollOrResize, { passive: true })
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting && e.target.id)
-          .sort((a, b) => (b.intersectionRatio ?? 0) - (a.intersectionRatio ?? 0))
-        if (visible[0]?.target?.id) setActive(visible[0].target.id)
-      },
-      { root: null, rootMargin: '-42% 0px -42% 0px', threshold: [0, 0.08, 0.2, 0.35, 0.5] },
-    )
-
-    elements.forEach((el) => observer.observe(el))
-    return () => observer.disconnect()
+    return () => {
+      if (rafId) window.cancelAnimationFrame(rafId)
+      window.removeEventListener('scroll', onScrollOrResize)
+      window.removeEventListener('resize', onScrollOrResize)
+    }
   }, [])
 
   useEffect(() => {
@@ -86,8 +112,8 @@ function NavbarComponent() {
       <nav
         className={`mx-auto flex max-w-6xl items-center justify-between gap-4 rounded-2xl border px-4 py-3 transition-all duration-300 sm:px-6 ${
           scrolled
-            ? 'surface-divider bg-[#111827]/62 shadow-[0_10px_30px_rgba(0,0,0,0.28)] backdrop-blur-lg'
-            : 'border-white/[0.08] bg-[#111827]/48 shadow-[0_8px_24px_rgba(0,0,0,0.22)] backdrop-blur-lg'
+            ? 'surface-divider bg-[#0a0a0c]/75 shadow-[0_10px_30px_rgba(0,0,0,0.4)] backdrop-blur-lg'
+            : 'border-white/[0.08] bg-[#0a0a0c]/58 shadow-[0_8px_24px_rgba(0,0,0,0.3)] backdrop-blur-lg'
         }`}
       >
         <motion.button

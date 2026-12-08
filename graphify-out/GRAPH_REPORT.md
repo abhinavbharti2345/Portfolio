@@ -1,16 +1,16 @@
 # Graph Report - Portfolio  (2026-12-08)
 
 ## Corpus Check
-- 39 files · ~103,555 words
+- 39 files · ~103,590 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 182 nodes · 269 edges · 20 communities (13 shown, 4 thin omitted)
+- 181 nodes · 268 edges · 20 communities (13 shown, 4 thin omitted)
 - Extraction: 93% EXTRACTED · 7% INFERRED · 0% AMBIGUOUS · INFERRED: 18 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `ab6aedf7`
+- Built from commit: `a0c47ab3`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -80,7 +80,7 @@ Nodes (17): framer-motion, gsap, lenis, dependencies, framer-motion, gsap, lenis
 
 ### Community 4 - "App.jsx"
 Cohesion: 0.13
-Nodes (13): initParallaxLayers(), initSectionReveal(), App(), Footer, links, Navbar, navIds, SpaceBackground (+5 more)
+Nodes (13): initParallaxLayers(), initSectionReveal(), App(), Footer, links, Navbar, SpaceBackground, getFinePointer() (+5 more)
 
 ### Community 5 - "HeroBackdrop.jsx"
 Cohesion: 0.24
@@ -88,7 +88,7 @@ Nodes (7): CosmicStream(), hash01(), FloatingElements(), HeroBackdrop(), fallbac
 
 ### Community 6 - "Contact.jsx"
 Cohesion: 0.20
-Nodes (5): fadeSlide, staggerContainer, About, links, SOCIAL
+Nodes (5): fadeSlide, staggerContainer, About, Contact, links
 
 ### Community 7 - "package.json"
 Cohesion: 0.20
@@ -103,8 +103,8 @@ Cohesion: 0.50
 Nodes (7): fieldStarPoint(), flowStarPoint(), hash01(), HERO_SPACE_BG, drawStar(), StarfieldCanvas, StarfieldCanvasComponent()
 
 ### Community 14 - "Home.jsx"
-Cohesion: 0.29
-Nodes (4): ScrollTransition, Contact, Hobbies, Projects
+Cohesion: 0.33
+Nodes (3): ScrollTransition, Hobbies, Projects
 
 ### Community 15 - "Hobbies.jsx"
 Cohesion: 0.29
@@ -115,21 +115,21 @@ Cohesion: 0.50
 Nodes (3): Intensity, Persistence, Rules
 
 ## Knowledge Gaps
-- **51 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+46 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 78 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **50 isolated node(s):** `name`, `private`, `version`, `type`, `dev` (+45 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 77 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `devDependencies` connect `devDependencies` to `package.json`?**
-  _High betweenness centrality (0.056) - this node is a cross-community bridge._
+  _High betweenness centrality (0.057) - this node is a cross-community bridge._
 - **Why does `dependencies` connect `dependencies` to `package.json`?**
-  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._
 - **Why does `SECTION_IDS` connect `App.jsx` to `Projects.jsx`, `components/Hero.jsx`, `Contact.jsx`, `Skills.jsx`, `Hobbies.jsx`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **What connects `name`, `private`, `version` to the rest of the system?**
-  _51 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _50 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `devDependencies` be split into smaller, more focused modules?**
   _Cohesion score 0.08 - nodes in this community are weakly interconnected._
 - **Should `dependencies` be split into smaller, more focused modules?**

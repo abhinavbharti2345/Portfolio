@@ -55,9 +55,9 @@ export const Button = memo(
 
     const variants = {
       primary:
-        'border border-white/10 bg-[#1f2937]/88 text-[var(--text-strong)] shadow-[0_0_0_1px_rgba(255,255,255,0.04)_inset] hover:border-[rgb(var(--section-accent-rgb)/0.5)] hover:shadow-[0_0_0_1px_rgba(255,255,255,0.06)_inset,0_12px_28px_rgb(var(--section-accent-rgb)/0.2)]',
+        'border border-white/10 bg-[#141416]/90 text-[var(--text-strong)] shadow-[0_0_0_1px_rgba(255,255,255,0.04)_inset] hover:border-[rgb(var(--section-accent-rgb)/0.5)] hover:shadow-[0_0_0_1px_rgba(255,255,255,0.06)_inset,0_12px_28px_rgb(var(--section-accent-rgb)/0.2)]',
       ghost:
-        'border border-white/8 bg-[#1f2937]/40 text-[var(--text-soft)] shadow-[0_8px_20px_rgba(0,0,0,0.18)] hover:border-[rgb(var(--section-accent-rgb)/0.38)] hover:text-[var(--text-strong)] hover:shadow-[0_10px_24px_rgb(var(--section-accent-rgb)/0.16)]',
+        'border border-white/8 bg-[#141416]/50 text-[var(--text-soft)] shadow-[0_8px_20px_rgba(0,0,0,0.26)] hover:border-[rgb(var(--section-accent-rgb)/0.38)] hover:text-[var(--text-strong)] hover:shadow-[0_10px_24px_rgb(var(--section-accent-rgb)/0.16)]',
     }
 
     const cls = `${base} ${variants[variant] ?? variants.primary} ${className}`

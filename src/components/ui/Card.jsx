@@ -45,7 +45,7 @@ function CardComponent({ className = '', children, enableTilt = true, ...rest })
         rotateY: enableTilt ? rotateY : 0,
         transformStyle: 'preserve-3d',
       }}
-      className={`group relative overflow-hidden rounded-3xl border border-white/8 bg-[#1f2937]/70 shadow-[0_10px_28px_rgba(0,0,0,0.24),0_0_0_1px_rgba(255,255,255,0.04)_inset] ${className}`}
+      className={`group relative overflow-hidden rounded-3xl border border-white/8 bg-[#111113]/78 shadow-[0_10px_28px_rgba(0,0,0,0.34),0_0_0_1px_rgba(255,255,255,0.04)_inset] ${className}`}
       {...rest}
     >
       <motion.span

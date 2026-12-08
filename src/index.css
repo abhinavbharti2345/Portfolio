@@ -5,19 +5,19 @@
   --font-display: "Outfit", "Segoe UI", sans-serif;
   --font-heading: "Space Grotesk", "Outfit", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  --color-surface: #1f2937;
-  --color-surface-elevated: #1f2937;
+  --color-surface: #111113;
+  --color-surface-elevated: #161618;
   --color-accent-violet: #d1b38b;
   --color-accent-blue: #7baecc;
   --spacing-section: clamp(4rem, 10vw, 8rem);
 }
 
 :root {
-  --bg-0: #0b0f1a;
-  --bg-1: #111827;
-  --surface: #1f2937;
-  --surface-0: rgb(31 41 55 / 0.66);
-  --surface-1: rgb(31 41 55 / 0.8);
+  --bg-0: #050506;
+  --bg-1: #0c0c0e;
+  --surface: #141416;
+  --surface-0: rgb(18 18 20 / 0.72);
+  --surface-1: rgb(24 24 27 / 0.84);
   --text-strong: #f4eae0;
   --text-soft: rgb(244 234 224 / 0.7);
   --text-muted: rgb(244 234 224 / 0.5);
@@ -121,7 +121,7 @@
 
 @layer utilities {
   .glass {
-    background: linear-gradient(170deg, rgb(31 41 55 / 0.56), rgb(31 41 55 / 0.44));
+    background: linear-gradient(170deg, rgb(18 18 20 / 0.72), rgb(12 12 14 / 0.58));
     border: 1px solid rgb(255 255 255 / 0.08);
     box-shadow:
       0 0 0 1px rgb(255 255 255 / 0.04) inset,
@@ -131,7 +131,7 @@
   }
 
   .glass-strong {
-    background: linear-gradient(165deg, rgb(31 41 55 / 0.75), rgb(31 41 55 / 0.58));
+    background: linear-gradient(165deg, rgb(16 16 18 / 0.88), rgb(10 10 12 / 0.76));
     border: 1px solid rgb(255 255 255 / 0.1);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
@@ -155,16 +155,16 @@
     overflow: hidden;
     border-radius: 1.5rem;
     border: 1px solid rgb(255 255 255 / 0.08);
-    background: linear-gradient(175deg, rgb(31 41 55 / 0.5), rgb(31 41 55 / 0.38));
-    box-shadow: 0 10px 30px rgb(0 0 0 / 0.22);
+    background: linear-gradient(175deg, rgb(18 18 20 / 0.68), rgb(12 12 14 / 0.54));
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.32);
   }
 
   .about-panel {
     position: relative;
     overflow: hidden;
     border-radius: 1.5rem;
-    border: 1px solid rgb(255 255 255 / 0.16);
-    background: linear-gradient(168deg, rgb(66 84 108 / 0.64), rgb(38 50 68 / 0.54));
+    border: 1px solid rgb(255 255 255 / 0.14);
+    background: linear-gradient(168deg, rgb(24 24 27 / 0.74), rgb(14 14 16 / 0.64));
     backdrop-filter: blur(11px);
     -webkit-backdrop-filter: blur(11px);
     box-shadow:

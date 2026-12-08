@@ -2013,7 +2013,7 @@
       "file_type": "code",
       "norm_label": "expertise",
       "source_file": "src/lib/data.js",
-      "source_location": "L137"
+      "source_location": "L126"
     },
     {
       "id": "src_lib_data_hobbies",
@@ -2024,7 +2024,7 @@
       "file_type": "code",
       "norm_label": "hobbies",
       "source_file": "src/lib/data.js",
-      "source_location": "L152"
+      "source_location": "L141"
     },
     {
       "id": "src_lib_data_projects",
@@ -2046,7 +2046,7 @@
       "file_type": "code",
       "norm_label": "techcategories",
       "source_file": "src/lib/data.js",
-      "source_location": "L118"
+      "source_location": "L107"
     },
     {
       "id": "src_components_ui_gloweffect",
@@ -4931,7 +4931,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/data.js",
-      "source_location": "L118",
+      "source_location": "L107",
       "weight": 1.0
     },
     {
@@ -4942,7 +4942,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/data.js",
-      "source_location": "L137",
+      "source_location": "L126",
       "weight": 1.0
     },
     {
@@ -4964,7 +4964,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/lib/data.js",
-      "source_location": "L152",
+      "source_location": "L141",
       "weight": 1.0
     },
     {

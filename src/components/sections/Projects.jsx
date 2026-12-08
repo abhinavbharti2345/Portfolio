@@ -8,7 +8,7 @@ import { modalBackdrop, modalPanel } from '../../animations/motionVariants'
 function ProjectCard({ project, onOpen, featured }) {
   return (
     <Card
-      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#1f2937]/90 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#1f2937]/78'} p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8 overflow-hidden`}
+      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8 overflow-hidden`}
       whileHover={{
         y: -6,
         boxShadow:
@@ -38,7 +38,7 @@ function ProjectCard({ project, onOpen, featured }) {
           {project.stack.map((t) => (
             <li
               key={t}
-              className="rounded-full border border-white/10 bg-[#111827]/55 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-[var(--text-soft)]"
+              className="rounded-full border border-white/10 bg-[#09090b]/70 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-[var(--text-soft)]"
             >
               {t}
             </li>

@@ -51,13 +51,13 @@ export const Button = memo(
     }, [mx, my])
 
     const base =
-      'relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-2.5 text-sm font-medium tracking-wide transition-all duration-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(var(--section-accent-rgb)/0.78)]'
+      'group relative isolate inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium tracking-wide transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[rgb(var(--section-accent-rgb)/0.78)]'
 
     const variants = {
       primary:
-        'border border-white/10 bg-[#141416]/90 text-[var(--text-strong)] shadow-[0_0_0_1px_rgba(255,255,255,0.04)_inset] hover:border-[rgb(var(--section-accent-rgb)/0.5)] hover:shadow-[0_0_0_1px_rgba(255,255,255,0.06)_inset,0_12px_28px_rgb(var(--section-accent-rgb)/0.2)]',
+        'text-[var(--text-strong)] drop-shadow-[0_0_12px_rgb(var(--section-accent-rgb)/0.5)]',
       ghost:
-        'border border-white/8 bg-[#141416]/50 text-[var(--text-soft)] shadow-[0_8px_20px_rgba(0,0,0,0.26)] hover:border-[rgb(var(--section-accent-rgb)/0.38)] hover:text-[var(--text-strong)] hover:shadow-[0_10px_24px_rgb(var(--section-accent-rgb)/0.16)]',
+        'text-[var(--text-soft)] hover:text-[var(--text-strong)]',
     }
 
     const cls = `${base} ${variants[variant] ?? variants.primary} ${className}`
@@ -78,17 +78,30 @@ export const Button = memo(
       ref: setRefs,
     }
 
+    const glowLayer = (
+      <span
+        aria-hidden
+        className={`pointer-events-none absolute -inset-x-2 -inset-y-1 -z-10 blur-md transition-opacity duration-300 ${
+          variant === 'ghost'
+            ? 'bg-[radial-gradient(closest-side,rgb(var(--section-accent-rgb)/0.24),transparent)] opacity-0 group-hover:opacity-100'
+            : 'bg-[radial-gradient(closest-side,rgb(var(--section-accent-rgb)/0.36),transparent)] opacity-80 group-hover:opacity-100'
+        }`}
+      />
+    )
+
     if (href) {
       return (
         <MotionA href={href} {...motionProps}>
-          <span className="relative z-10">{children}</span>
+          {glowLayer}
+          <span className="relative z-10 inline-flex items-center gap-2">{children}</span>
         </MotionA>
       )
     }
 
     return (
       <MotionButton type="button" {...motionProps}>
-        <span className="relative z-10">{children}</span>
+        {glowLayer}
+        <span className="relative z-10 inline-flex items-center gap-2">{children}</span>
       </MotionButton>
     )
   }),

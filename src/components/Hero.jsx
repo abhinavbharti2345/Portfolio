@@ -185,6 +185,7 @@ export const Hero = memo(
                 >
                   <Button href={`#${SECTION_IDS.projects}`} magnetic>
                     View work
+                    <span className="transition-transform duration-300 group-hover:translate-x-0.5">→</span>
                   </Button>
                 </motion.div>
                 <motion.div

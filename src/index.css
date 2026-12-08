@@ -9,7 +9,7 @@
   --color-surface-elevated: #161618;
   --color-accent-violet: #d1b38b;
   --color-accent-blue: #7baecc;
-  --spacing-section: clamp(3rem, 7vw, 5.5rem);
+  --spacing-section: clamp(3rem, 6vw, 5.5rem);
 }
 
 :root {
@@ -49,7 +49,7 @@
 
 @layer base {
   html {
-    font-size: 14px;
+    font-size: clamp(13.5px, 0.25vw + 12.2px, 15px);
     scroll-behavior: auto;
     scroll-padding-top: 5.5rem;
     scroll-snap-type: none;

@@ -45,12 +45,12 @@ function CardComponent({ className = '', children, enableTilt = true, ...rest })
         rotateY: enableTilt ? rotateY : 0,
         transformStyle: 'preserve-3d',
       }}
-      className={`group relative overflow-hidden rounded-3xl border border-white/8 bg-[#111113]/78 shadow-[0_10px_28px_rgba(0,0,0,0.34),0_0_0_1px_rgba(255,255,255,0.04)_inset] ${className}`}
+      className={`group relative overflow-hidden rounded-3xl bg-[radial-gradient(115%_95%_at_16%_14%,rgb(var(--section-accent-rgb)/0.1),rgba(255,255,255,0.025)_42%,rgba(5,5,6,0.5)_72%,transparent_100%)] ${className}`}
       {...rest}
     >
       <motion.span
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+        className="pointer-events-none absolute inset-0 opacity-35 transition-opacity duration-300 group-hover:opacity-100"
         style={{ background: glow }}
       />
       <div className="relative z-10 h-full">{children}</div>

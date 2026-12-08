@@ -64,7 +64,7 @@ function SkillsComponent() {
                 key={exp.title}
                 variants={fadeSlide}
                 whileHover={{ y: -3, transition: { type: 'spring', stiffness: 320, damping: 22 } }}
-                className="flex flex-1 flex-col justify-center rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.09] to-transparent p-5 shadow-[0_24px_80px_rgba(0,0,0,0.4)] sm:p-7"
+                className="flex flex-1 flex-col justify-center rounded-3xl bg-[radial-gradient(110%_85%_at_18%_20%,rgb(var(--section-accent-rgb)/0.09),rgba(5,5,6,0.48)_65%,transparent_100%)] p-5 transition-colors duration-300 hover:bg-[radial-gradient(110%_85%_at_18%_20%,rgb(var(--section-accent-rgb)/0.16),rgba(5,5,6,0.52)_65%,transparent_100%)] sm:p-7"
               >
                 <h3 className="text-lg font-semibold text-[var(--text-strong)]">{exp.title}</h3>
                 <p className="readable-copy mt-3 text-sm leading-relaxed">{exp.detail}</p>

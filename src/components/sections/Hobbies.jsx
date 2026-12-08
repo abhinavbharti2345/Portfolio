@@ -58,12 +58,8 @@ function HobbiesComponent() {
             <motion.article
               key={h.title}
               variants={fadeSlide}
-              whileHover={{
-                y: -6,
-                boxShadow:
-                  '0 28px 90px rgba(0,0,0,0.55), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.26)',
-              }}
-              className="glass flex h-full flex-col gap-4 rounded-3xl p-5 transition-colors duration-300 sm:p-6"
+              whileHover={{ y: -6 }}
+              className="glass flex h-full flex-col gap-4 rounded-3xl p-5 transition-colors duration-300 hover:bg-[radial-gradient(110%_85%_at_20%_10%,rgb(var(--section-accent-rgb)/0.14),rgba(5,5,6,0.55)_68%,transparent_100%)] sm:p-6"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/5">
                 <Icon name={h.icon} />

@@ -8,12 +8,8 @@ import { modalBackdrop, modalPanel } from '../../animations/motionVariants'
 function ProjectCard({ project, onOpen, featured }) {
   return (
     <Card
-      className={`group relative h-full cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-5 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-7 lg:p-8 overflow-hidden`}
-      whileHover={{
-        y: -6,
-        boxShadow:
-          '0 20px 40px rgba(0,0,0,0.4), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.4)',
-      }}
+      className={`group relative h-full cursor-pointer ${featured ? 'sm:col-span-2' : ''} p-5 transition-transform duration-400 hover:-translate-y-1 sm:p-7 lg:p-8 overflow-hidden`}
+      whileHover={{ y: -6 }}
       whileTap={{ scale: 0.99 }}
       onClick={() => onOpen(project)}
       role="button"
@@ -89,10 +85,10 @@ function ProjectsComponent() {
             return (
               <div
                 key={p.id}
-                className={`rounded-2xl border transition-colors ${
+                className={`rounded-2xl transition-colors duration-300 ${
                   isExpanded
-                    ? 'border-[rgb(var(--section-accent-rgb)/0.38)] bg-[#111113]/95'
-                    : 'border-white/8 bg-[#111113]/85'
+                    ? 'bg-[radial-gradient(ellipse_95%_90%_at_30%_30%,rgb(var(--section-accent-rgb)/0.14),rgba(5,5,6,0.6)_65%,transparent_100%)]'
+                    : 'bg-[radial-gradient(ellipse_95%_90%_at_20%_50%,rgb(var(--section-accent-rgb)/0.06),rgba(5,5,6,0.45)_65%,transparent_100%)]'
                 }`}
               >
                 <button

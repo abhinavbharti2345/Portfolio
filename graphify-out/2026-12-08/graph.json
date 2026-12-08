@@ -73,7 +73,7 @@
       "file_type": "code",
       "norm_label": "projectscomponent()",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L51"
+      "source_location": "L53"
     },
     {
       "id": "src_components_sections_skills_skillscomponent",
@@ -671,7 +671,7 @@
       "file_type": "code",
       "norm_label": "memoprojectcard",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49"
+      "source_location": "L51"
     },
     {
       "id": "src_components_sections_projects_projects",
@@ -682,7 +682,7 @@
       "file_type": "code",
       "norm_label": "projects",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306"
+      "source_location": "L308"
     },
     {
       "id": "src_components_sections_skills",
@@ -4568,7 +4568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306",
+      "source_location": "L308",
       "weight": 1.0
     },
     {
@@ -4579,7 +4579,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -4959,7 +4959,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306",
+      "source_location": "L308",
       "weight": 1.0
     },
     {
@@ -4971,7 +4971,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0
     },
     {

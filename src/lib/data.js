@@ -153,8 +153,8 @@ export const hobbies = [
   },
   {
     title: 'Beyond the Screen',
-    copy: 'There\'s more to life than a screen. I enjoy travelling, capturing moments through photography and anything that brings out my competitive side.',
+    copy: 'There\'s more to life than a screen. I enjoy travelling, capturing moments through photography, following F1 weekends, and anything that brings out my competitive side.',
     icon: 'compass',
-    into: ['Travel', 'Photography', 'Table Tennis'],
+    into: ['Travel', 'Photography', 'Table Tennis', 'F1'],
   },
 ]

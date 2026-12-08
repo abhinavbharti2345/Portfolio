@@ -4,21 +4,27 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 export function initSectionReveal(root = document) {
+  const isTouchOrCompact =
+    typeof window !== 'undefined' &&
+    window.matchMedia('(max-width: 1024px), (pointer: coarse)').matches
+
   const ctx = gsap.context(() => {
     gsap.utils.toArray('[data-reveal]').forEach((el) => {
       gsap.fromTo(
         el,
-        { autoAlpha: 0, y: 40, filter: 'blur(10px)' },
+        isTouchOrCompact
+          ? { autoAlpha: 0, y: 18 }
+          : { autoAlpha: 0, y: 36, filter: 'blur(8px)' },
         {
           autoAlpha: 1,
           y: 0,
-          filter: 'blur(0px)',
-          duration: 0.9,
+          ...(isTouchOrCompact ? {} : { filter: 'blur(0px)' }),
+          duration: isTouchOrCompact ? 0.45 : 0.85,
           ease: 'power3.out',
           scrollTrigger: {
             trigger: el,
-            start: 'top 82%',
-            toggleActions: 'play none none reverse',
+            start: isTouchOrCompact ? 'top 92%' : 'top 84%',
+            toggleActions: isTouchOrCompact ? 'play none none none' : 'play none none reverse',
           },
         },
       )

@@ -301,7 +301,7 @@
       "file_type": "code",
       "norm_label": "initparallaxlayers()",
       "source_file": "src/animations/gsapAnimations.js",
-      "source_location": "L31"
+      "source_location": "L37"
     },
     {
       "id": "src_animations_gsapanimations_initsectionreveal",
@@ -539,7 +539,7 @@
       "file_type": "code",
       "norm_label": "cardhover",
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L19"
+      "source_location": "L18"
     },
     {
       "id": "src_animations_motionvariants_fadeslide",
@@ -561,7 +561,7 @@
       "file_type": "code",
       "norm_label": "modalbackdrop",
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L28"
+      "source_location": "L27"
     },
     {
       "id": "src_animations_motionvariants_modalpanel",
@@ -572,7 +572,7 @@
       "file_type": "code",
       "norm_label": "modalpanel",
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L34"
+      "source_location": "L33"
     },
     {
       "id": "src_animations_motionvariants_staggercontainer",
@@ -583,7 +583,7 @@
       "file_type": "code",
       "norm_label": "staggercontainer",
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L11"
+      "source_location": "L10"
     },
     {
       "id": "src_components_scrolltransition",
@@ -605,7 +605,7 @@
       "file_type": "code",
       "norm_label": "scrolltransition",
       "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L49"
+      "source_location": "L52"
     },
     {
       "id": "src_components_sections_about",
@@ -4271,7 +4271,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/animations/gsapAnimations.js",
-      "source_location": "L31",
+      "source_location": "L37",
       "weight": 1.0
     },
     {
@@ -4304,7 +4304,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L11",
+      "source_location": "L10",
       "weight": 1.0
     },
     {
@@ -4315,7 +4315,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L19",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -4326,7 +4326,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L28",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -4337,7 +4337,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/animations/motionVariants.js",
-      "source_location": "L34",
+      "source_location": "L33",
       "weight": 1.0
     },
     {
@@ -4502,7 +4502,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L49",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -4911,7 +4911,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L49",
+      "source_location": "L52",
       "weight": 1.0
     },
     {
@@ -5084,5 +5084,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "f1154174d0286ac3cb6c8b5304eae1ecd840d47e"
+  "built_at_commit": "b35a390f0a73341dfb7b5d45f354e8bbaddfc73c"
 }

@@ -62,10 +62,14 @@ export const Hero = memo(
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
 
+    const isCompactViewport =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 1024px), (pointer: coarse)').matches
+
     useLayoutEffect(() => {
       const root = rootRef.current
       const zoom = zoomRef.current
-      if (!root || !zoom || reduced) return undefined
+      if (!root || !zoom || reduced || isCompactViewport) return undefined
 
       const ctx = gsap.context(() => {
         ScrollTrigger.create({

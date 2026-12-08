@@ -14,7 +14,10 @@ function ScrollTransitionComponent({ heroSectionRef, children }) {
   useLayoutEffect(() => {
     const hero = heroSectionRef?.current
     const el = wrapRef.current
-    if (!hero || !el) return undefined
+    const isCompactViewport =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 1024px), (pointer: coarse), (prefers-reduced-motion: reduce)').matches
+    if (!hero || !el || isCompactViewport) return undefined
 
     gsap.set(el, { opacity: 0.55, y: 42, willChange: 'transform, opacity' })
 

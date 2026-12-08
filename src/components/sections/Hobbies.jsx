@@ -36,10 +36,10 @@ function HobbiesComponent() {
   return (
     <section
       id={SECTION_IDS.hobbies}
-      className="theme-hobbies relative flex min-h-[100svh] items-center px-4 py-[var(--spacing-section)] sm:px-8"
+      className="theme-hobbies relative flex min-h-0 items-center px-4 py-16 sm:min-h-[100svh] sm:px-8 sm:py-[var(--spacing-section)]"
     >
       <div className="mx-auto w-full max-w-6xl">
-        <div data-reveal className="section-shell max-w-2xl p-7 sm:p-8">
+        <div data-reveal className="section-shell max-w-2xl p-6 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Beyond the code</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
             Personality & play
@@ -52,7 +52,7 @@ function HobbiesComponent() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-10%' }}
-          className="mt-12 grid items-stretch gap-5 md:grid-cols-3"
+          className="mt-10 grid items-stretch gap-5 sm:mt-12 md:grid-cols-3"
         >
           {hobbies.map((h) => (
             <motion.article
@@ -63,7 +63,7 @@ function HobbiesComponent() {
                 boxShadow:
                   '0 28px 90px rgba(0,0,0,0.55), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.26)',
               }}
-              className="glass flex h-full flex-col gap-4 rounded-3xl p-6 transition-colors duration-300"
+              className="glass flex h-full flex-col gap-4 rounded-3xl p-5 transition-colors duration-300 sm:p-6"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/5">
                 <Icon name={h.icon} />

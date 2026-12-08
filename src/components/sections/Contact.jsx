@@ -28,7 +28,7 @@ function ContactComponent() {
   return (
     <section
       id={SECTION_IDS.contact}
-      className="theme-contact relative flex min-h-[calc(100svh-6rem)] items-center px-4 py-[var(--spacing-section)] sm:px-8"
+      className="theme-contact relative flex min-h-[75svh] items-center px-4 py-16 sm:min-h-[calc(100svh-6rem)] sm:px-8 sm:py-[var(--spacing-section)]"
     >
       <div className="mx-auto w-full max-w-6xl">
         <motion.div
@@ -37,15 +37,15 @@ function ContactComponent() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-12%' }}
-          className="section-shell relative overflow-hidden p-8 sm:p-12 lg:p-14"
+          className="section-shell relative overflow-hidden p-6 sm:p-12 lg:p-14"
         >
           <div
             aria-hidden
-            className="pointer-events-none absolute -right-20 top-0 h-72 w-72 rounded-full bg-[rgb(var(--section-accent-rgb)/0.25)] blur-3xl"
+            className="pointer-events-none absolute -right-20 top-0 h-48 w-48 rounded-full bg-[rgb(var(--section-accent-rgb)/0.25)] blur-3xl sm:h-72 sm:w-72"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute -left-16 bottom-0 h-64 w-64 rounded-full bg-[rgb(var(--section-accent-rgb)/0.2)] blur-3xl"
+            className="pointer-events-none absolute -left-16 bottom-0 h-44 w-44 rounded-full bg-[rgb(var(--section-accent-rgb)/0.2)] blur-3xl sm:h-64 sm:w-64"
           />
 
           <motion.div variants={fadeSlide} className="relative max-w-xl">

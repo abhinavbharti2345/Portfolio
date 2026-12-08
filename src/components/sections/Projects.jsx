@@ -8,7 +8,7 @@ import { modalBackdrop, modalPanel } from '../../animations/motionVariants'
 function ProjectCard({ project, onOpen, featured }) {
   return (
     <Card
-      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-6 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-8 overflow-hidden`}
+      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-5 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-7 lg:p-8 overflow-hidden`}
       whileHover={{
         y: -6,
         boxShadow:
@@ -70,17 +70,17 @@ function ProjectsComponent() {
       className="theme-projects relative px-4 py-[var(--spacing-section)] sm:px-8"
     >
       <div className="mx-auto max-w-6xl">
-        <div data-reveal className="section-shell max-w-2xl p-7 sm:p-8">
+        <div data-reveal className="section-shell max-w-2xl p-6 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Selected work</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
             Projects with depth
           </h2>
-          <p className="readable-copy mt-4 text-base">
+          <p className="readable-copy mt-4 text-sm sm:text-base">
             Full-stack AI systems, developer tooling, and offline-first products—from AST analysis to 3D terrain twins. Tap a card to explore.
           </p>
         </div>
 
-        <div className="perspective-[1400px] mt-14 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-2">
+        <div className="perspective-[1400px] mt-10 grid gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-2">
           {list.map((p) => (
             <MemoProjectCard key={p.id} project={p} onOpen={setActive} />
           ))}
@@ -103,7 +103,7 @@ function ProjectsComponent() {
               role="dialog"
               aria-modal="true"
               aria-labelledby="project-title"
-              className="relative z-[61] flex w-full max-w-2xl max-h-[90vh] flex-col rounded-3xl glass-strong p-6 shadow-[0_24px_64px_rgba(0,0,0,0.5)] sm:p-8"
+              className="relative z-[61] flex max-h-[88dvh] w-full max-w-2xl flex-col rounded-2xl glass-strong p-5 shadow-[0_24px_64px_rgba(0,0,0,0.5)] sm:max-h-[90vh] sm:rounded-3xl sm:p-8"
               variants={modalPanel}
               initial="hidden"
               animate="show"

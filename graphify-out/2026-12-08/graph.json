@@ -25,7 +25,7 @@
       "file_type": "code",
       "norm_label": "projectscomponent()",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L55"
+      "source_location": "L51"
     },
     {
       "id": "src_components_ui_card_cardcomponent",
@@ -583,7 +583,7 @@
       "file_type": "code",
       "norm_label": "memoprojectcard",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L53"
+      "source_location": "L49"
     },
     {
       "id": "src_components_ui_card",
@@ -1012,7 +1012,7 @@
       "file_type": "code",
       "norm_label": "projects",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L218"
+      "source_location": "L214"
     },
     {
       "id": "src_pages_home",
@@ -4656,7 +4656,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L218",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -4667,7 +4667,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L53",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -5047,7 +5047,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L218",
+      "source_location": "L214",
       "weight": 1.0
     },
     {
@@ -5059,7 +5059,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L53",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -5172,5 +5172,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "a0c47ab36f8e49cd7d6c167f44ffbc9f65976d6d"
+  "built_at_commit": "9d6ba3b8ba5009d589dd0bbad93990a0079b93a1"
 }

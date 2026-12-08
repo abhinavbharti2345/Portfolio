@@ -145,7 +145,7 @@
       "file_type": "code",
       "norm_label": "hobbiescomponent()",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L63"
+      "source_location": "L64"
     },
     {
       "id": "src_components_sections_hobbies_icon",
@@ -1001,7 +1001,7 @@
       "file_type": "code",
       "norm_label": "hobbies",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L184"
+      "source_location": "L191"
     },
     {
       "id": "src_components_sections_projects_projects",
@@ -1070,13 +1070,13 @@
       "source_location": "L7"
     },
     {
-      "id": "src_components_sections_hobbies_uxfocusareas",
-      "label": "uxFocusAreas",
+      "id": "src_components_sections_hobbies_homelabfocusareas",
+      "label": "homelabFocusAreas",
       "_origin": "ast",
       "community": 15,
       "community_name": "Hobbies.jsx",
       "file_type": "code",
-      "norm_label": "uxfocusareas",
+      "norm_label": "homelabfocusareas",
       "source_file": "src/components/sections/Hobbies.jsx",
       "source_location": "L23"
     },
@@ -4601,12 +4601,12 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L184",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
       "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_uxfocusareas",
+      "target": "src_components_sections_hobbies_homelabfocusareas",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -5035,7 +5035,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L184",
+      "source_location": "L191",
       "weight": 1.0
     },
     {
@@ -5172,5 +5172,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "9d6ba3b8ba5009d589dd0bbad93990a0079b93a1"
+  "built_at_commit": "96c4bd641efffa0152a284d3db1b01093681bf96"
 }

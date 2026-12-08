@@ -145,9 +145,9 @@ export const hobbies = [
     icon: 'gamepad',
   },
   {
-    title: 'UI/UX craft',
-    copy: 'Studying interfaces everywhere: airports, consoles, dashboards. Always chasing clarity.',
-    icon: 'layout',
+    title: 'Home-lab & tinkering',
+    copy: 'Running Linux, CasaOS, Docker containers, Minecraft servers, and automated rclone backups.',
+    icon: 'server',
   },
   {
     title: 'Creative builds',

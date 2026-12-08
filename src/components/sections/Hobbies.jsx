@@ -20,11 +20,11 @@ const gamingFpsFavorites = [
   'PUBG PC',
 ]
 
-const uxFocusAreas = [
-  'Typography hierarchy and spacing rhythm',
-  'Navigation clarity and task-first flows',
-  'Motion that improves understanding',
-  'Dark theme readability and contrast balance',
+const homelabFocusAreas = [
+  'Linux environments & CasaOS',
+  'Dockerized self-hosted services',
+  'Custom Minecraft servers',
+  'Automated rclone backup workflows',
 ]
 
 const creativeBuildTypes = [
@@ -45,11 +45,12 @@ function Icon({ name }) {
       </svg>
     )
   }
-  if (name === 'layout') {
+  if (name === 'server') {
     return (
       <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-        <rect x="3" y="3" width="18" height="18" rx="2" />
-        <path d="M3 9h18M9 21V9" strokeLinecap="round" />
+        <rect x="3" y="4" width="18" height="6" rx="2" />
+        <rect x="3" y="14" width="18" height="6" rx="2" />
+        <path d="M7 7h.01M7 17h.01M11 7h6M11 17h6" strokeLinecap="round" />
       </svg>
     )
   }
@@ -66,9 +67,9 @@ function HobbiesComponent() {
   return (
     <section
       id={SECTION_IDS.hobbies}
-      className="theme-hobbies relative px-4 py-[var(--spacing-section)] sm:px-8"
+      className="theme-hobbies relative flex min-h-[100svh] items-center px-4 py-[var(--spacing-section)] sm:px-8"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto w-full max-w-6xl">
         <div data-reveal className="section-shell max-w-2xl p-7 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Beyond the code</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
@@ -86,15 +87,18 @@ function HobbiesComponent() {
         >
           {hobbies.map((h) => {
             const isGaming = h.title.toLowerCase() === 'gaming'
-            const isUx = h.title.toLowerCase() === 'ui/ux craft'
+            const isHomelab = h.title.toLowerCase() === 'home-lab & tinkering'
             const isCreative = h.title.toLowerCase() === 'creative builds'
-            const isExpandable = isGaming || isUx || isCreative
+            const isExpandable = isGaming || isHomelab || isCreative
             const isExpanded = expandedCard === h.title
 
             return (
             <motion.article
               key={h.title}
               variants={fadeSlide}
+              onClick={() => {
+                if (isExpandable) setExpandedCard((prev) => (prev === h.title ? null : h.title))
+              }}
               onMouseEnter={() => {
                 if (isExpandable) setExpandedCard(h.title)
               }}
@@ -120,9 +124,12 @@ function HobbiesComponent() {
               </div>
               <h3 className="text-lg font-semibold text-[var(--text-strong)]">{h.title}</h3>
               <p className="readable-copy text-sm leading-relaxed">{h.copy}</p>
+              {isExpandable && !isExpanded ? (
+                <span className="section-kicker text-xs font-medium opacity-75">Explore →</span>
+              ) : null}
 
               <AnimatePresence initial={false}>
-                {(isGaming || isUx || isCreative) && isExpanded ? (
+                {(isGaming || isHomelab || isCreative) && isExpanded ? (
                   <motion.div
                     initial={{ opacity: 0, height: 0, y: 8 }}
                     animate={{ opacity: 1, height: 'auto', y: 0 }}
@@ -148,13 +155,13 @@ function HobbiesComponent() {
                       </>
                     ) : null}
 
-                    {isUx ? (
+                    {isHomelab ? (
                       <>
                         <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                          What I refine most
+                          What I run &amp; automate
                         </p>
                         <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                          {uxFocusAreas.join(' • ')}
+                          {homelabFocusAreas.join(' • ')}
                         </p>
                       </>
                     ) : null}

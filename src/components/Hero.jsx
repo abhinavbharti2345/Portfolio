@@ -24,7 +24,7 @@ function ScrollCue() {
   return (
     <motion.a
       href={`#${SECTION_IDS.about}`}
-      className="absolute bottom-[min(14vh,140px)] left-1/2 z-30 hidden -translate-x-1/2 flex-col items-center gap-2 text-zinc-500 sm:flex"
+      className="hero-scroll-cue absolute bottom-[min(14vh,140px)] left-1/2 z-30 hidden -translate-x-1/2 flex-col items-center gap-2 text-zinc-500 sm:flex"
       initial={{ opacity: 0, y: 10 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 1, duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
@@ -121,10 +121,10 @@ export const Hero = memo(
             className="pointer-events-none absolute inset-0 z-[2] bg-[radial-gradient(ellipse_65%_46%_at_50%_76%,rgb(var(--section-accent-rgb)/0.08),transparent_74%)]"
           />
 
-          <div className="relative z-10 flex min-h-0 flex-1 flex-col px-4 pb-4 pt-28 sm:px-10 sm:pb-6 sm:pt-28">
+          <div className="hero-inner relative z-10 flex min-h-0 flex-1 flex-col px-4 pb-4 pt-28 sm:px-10 sm:pb-6 sm:pt-28">
             <div
               ref={textRef}
-              className="mx-auto w-full max-w-3xl text-center sm:text-left"
+              className="hero-copy mx-auto w-full max-w-3xl text-center sm:text-left"
               style={reduced ? undefined : { willChange: 'opacity, transform' }}
             >
               <motion.p
@@ -170,7 +170,7 @@ export const Hero = memo(
                     transition: { staggerChildren: 0.09, delayChildren: 0.36 },
                   },
                 }}
-                className="mt-8 flex flex-wrap justify-center gap-3 sm:justify-start"
+                className="hero-actions mt-8 flex flex-wrap justify-center gap-3 sm:justify-start"
               >
                 <motion.div
                   variants={{
@@ -205,10 +205,10 @@ export const Hero = memo(
               </motion.div>
             </div>
 
-            <div className="relative mt-auto flex flex-1 flex-col items-center justify-end pt-6 sm:pt-10">
+            <div className="hero-portrait-stage relative mt-auto flex flex-1 flex-col items-center justify-end pt-6 sm:pt-10">
               <div
                 ref={portraitWrapRef}
-                className="relative z-[15] -mb-2 w-[min(92vw,980px)] max-w-[980px] px-1 sm:-mb-[min(9vh,74px)] sm:w-[min(100vw,980px)] sm:px-2"
+                className="hero-portrait-wrap relative z-[15] -mb-2 w-[min(92vw,980px)] max-w-[980px] px-1 sm:-mb-[min(9vh,74px)] sm:w-[min(100vw,980px)] sm:px-2"
               >
                 <div
                   aria-hidden
@@ -238,7 +238,7 @@ export const Hero = memo(
                       initial={{ opacity: 0, y: 24, filter: 'blur(8px)' }}
                       animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                       transition={{ duration: 0.85, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
-                      className="relative mx-auto block h-auto max-h-[44svh] w-full object-contain object-bottom drop-shadow-[0_24px_58px_rgba(0,0,0,0.5)] sm:max-h-[min(90vh,900px)]"
+                      className="hero-portrait-img relative mx-auto block h-auto max-h-[44svh] w-full object-contain object-bottom drop-shadow-[0_24px_58px_rgba(0,0,0,0.5)] sm:max-h-[min(90vh,900px)]"
                     />
                   </motion.div>
                 </div>

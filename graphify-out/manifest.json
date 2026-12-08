@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.jsx": {
-    "mtime": 1796723923.9015958,
-    "seen": 1796723928.4005458,
-    "ast_hash": "cd0fd164e3ff119bab0ec28775a040eb",
+    "mtime": 1796724116.9604468,
+    "seen": 1796724121.0662026,
+    "ast_hash": "1907a8b0b5cf9e68f87e6e79917a340c",
     "semantic_hash": ""
   },
   "src/components/ParticleCanvas.jsx": {

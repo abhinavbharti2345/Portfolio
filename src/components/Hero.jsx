@@ -256,10 +256,6 @@ export const Hero = memo(
                   />
                 </Suspense>
 
-                <span
-                  aria-hidden
-                  className="pointer-events-none absolute -bottom-3 left-1/2 z-[12] h-36 w-[84%] -translate-x-1/2 rounded-[100%] bg-[linear-gradient(to_bottom,rgba(5,5,6,0.08),rgba(5,5,6,0.92))] blur-2xl"
-                />
               </div>
             </div>
           </div>

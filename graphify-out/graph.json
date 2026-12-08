@@ -4,12 +4,60 @@
   "graph": {},
   "nodes": [
     {
+      "id": "src_components_scrolltransition_scrolltransitioncomponent",
+      "label": "ScrollTransitionComponent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "scrolltransitioncomponent()",
+      "source_file": "src/components/ScrollTransition.jsx",
+      "source_location": "L11"
+    },
+    {
+      "id": "src_components_sections_about_aboutcomponent",
+      "label": "AboutComponent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "aboutcomponent()",
+      "source_file": "src/components/sections/About.jsx",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_components_sections_hobbies_hobbiescomponent",
+      "label": "HobbiesComponent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "hobbiescomponent()",
+      "source_file": "src/components/sections/Hobbies.jsx",
+      "source_location": "L35"
+    },
+    {
+      "id": "src_components_sections_hobbies_icon",
+      "label": "Icon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "icon()",
+      "source_file": "src/components/sections/Hobbies.jsx",
+      "source_location": "L7"
+    },
+    {
       "id": "src_components_sections_projects_projectcard",
       "label": "ProjectCard()",
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "projectcard()",
       "source_file": "src/components/sections/Projects.jsx",
@@ -21,11 +69,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "projectscomponent()",
       "source_file": "src/components/sections/Projects.jsx",
       "source_location": "L51"
+    },
+    {
+      "id": "src_components_sections_skills_skillscomponent",
+      "label": "SkillsComponent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "skillscomponent()",
+      "source_file": "src/components/sections/Skills.jsx",
+      "source_location": "L22"
+    },
+    {
+      "id": "src_components_sections_skills_techcategory",
+      "label": "TechCategory()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "techcategory()",
+      "source_file": "src/components/sections/Skills.jsx",
+      "source_location": "L7"
     },
     {
       "id": "src_components_ui_card_cardcomponent",
@@ -33,11 +105,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "cardcomponent()",
       "source_file": "src/components/ui/Card.jsx",
       "source_location": "L6"
+    },
+    {
+      "id": "src_pages_home_homecomponent",
+      "label": "HomeComponent()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "homecomponent()",
+      "source_file": "src/pages/Home.jsx",
+      "source_location": "L10"
     },
     {
       "id": "src_hooks_usescroll_usescrollprogress",
@@ -110,54 +194,6 @@
       "norm_label": "starfieldcanvascomponent()",
       "source_file": "src/components/StarfieldCanvas.jsx",
       "source_location": "L24"
-    },
-    {
-      "id": "src_components_scrolltransition_scrolltransitioncomponent",
-      "label": "ScrollTransitionComponent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "scrolltransitioncomponent()",
-      "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L11"
-    },
-    {
-      "id": "src_pages_home_homecomponent",
-      "label": "HomeComponent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "homecomponent()",
-      "source_file": "src/pages/Home.jsx",
-      "source_location": "L10"
-    },
-    {
-      "id": "src_components_sections_hobbies_hobbiescomponent",
-      "label": "HobbiesComponent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "hobbiescomponent()",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L64"
-    },
-    {
-      "id": "src_components_sections_hobbies_icon",
-      "label": "Icon()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "icon()",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L37"
     },
     {
       "id": "src_animations_disintegration_computecontainrect",
@@ -304,18 +340,6 @@
       "source_location": "L4"
     },
     {
-      "id": "src_components_layout_navbar_navbarcomponent",
-      "label": "NavbarComponent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "navbarcomponent()",
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L13"
-    },
-    {
       "id": "src_components_spacebackground_spacebackgroundcomponent",
       "label": "SpaceBackgroundComponent()",
       "_callable": true,
@@ -436,16 +460,16 @@
       "source_location": "L8"
     },
     {
-      "id": "src_components_sections_about_aboutcomponent",
-      "label": "AboutComponent()",
+      "id": "src_components_layout_navbar_navbarcomponent",
+      "label": "NavbarComponent()",
       "_callable": true,
       "_origin": "ast",
       "community": 6,
       "community_name": "Contact.jsx",
       "file_type": "code",
-      "norm_label": "aboutcomponent()",
-      "source_file": "src/components/sections/About.jsx",
-      "source_location": "L7"
+      "norm_label": "navbarcomponent()",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L13"
     },
     {
       "id": "src_components_sections_contact_contactcomponent",
@@ -484,30 +508,6 @@
       "source_location": "L14"
     },
     {
-      "id": "src_components_sections_skills_skillscomponent",
-      "label": "SkillsComponent()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "skillscomponent()",
-      "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L22"
-    },
-    {
-      "id": "src_components_sections_skills_techcategory",
-      "label": "TechCategory()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "techcategory()",
-      "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L7"
-    },
-    {
       "id": "src_components_ui_gloweffect_gloweffectcomponent",
       "label": "GlowEffectComponent()",
       "_callable": true,
@@ -524,7 +524,7 @@
       "label": "motionVariants.js",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "motionvariants.js",
       "source_file": "src/animations/motionVariants.js",
@@ -535,18 +535,29 @@
       "label": "cardHover",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "cardhover",
       "source_file": "src/animations/motionVariants.js",
       "source_location": "L19"
     },
     {
+      "id": "src_animations_motionvariants_fadeslide",
+      "label": "fadeSlide",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "fadeslide",
+      "source_file": "src/animations/motionVariants.js",
+      "source_location": "L1"
+    },
+    {
       "id": "src_animations_motionvariants_modalbackdrop",
       "label": "modalBackdrop",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "modalbackdrop",
       "source_file": "src/animations/motionVariants.js",
@@ -557,18 +568,95 @@
       "label": "modalPanel",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "modalpanel",
       "source_file": "src/animations/motionVariants.js",
       "source_location": "L34"
     },
     {
+      "id": "src_animations_motionvariants_staggercontainer",
+      "label": "staggerContainer",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "staggercontainer",
+      "source_file": "src/animations/motionVariants.js",
+      "source_location": "L11"
+    },
+    {
+      "id": "src_components_scrolltransition",
+      "label": "ScrollTransition.jsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "scrolltransition.jsx",
+      "source_file": "src/components/ScrollTransition.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_scrolltransition_scrolltransition",
+      "label": "ScrollTransition",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "scrolltransition",
+      "source_file": "src/components/ScrollTransition.jsx",
+      "source_location": "L49"
+    },
+    {
+      "id": "src_components_sections_about",
+      "label": "About.jsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "about.jsx",
+      "source_file": "src/components/sections/About.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_sections_about_about",
+      "label": "About",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "about",
+      "source_file": "src/components/sections/About.jsx",
+      "source_location": "L42"
+    },
+    {
+      "id": "src_components_sections_hobbies",
+      "label": "Hobbies.jsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "hobbies.jsx",
+      "source_file": "src/components/sections/Hobbies.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_sections_hobbies_hobbies",
+      "label": "Hobbies",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "hobbies",
+      "source_file": "src/components/sections/Hobbies.jsx",
+      "source_location": "L92"
+    },
+    {
       "id": "src_components_sections_projects",
       "label": "Projects.jsx",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "projects.jsx",
       "source_file": "src/components/sections/Projects.jsx",
@@ -579,18 +667,51 @@
       "label": "MemoProjectCard",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "memoprojectcard",
       "source_file": "src/components/sections/Projects.jsx",
       "source_location": "L49"
     },
     {
+      "id": "src_components_sections_projects_projects",
+      "label": "Projects",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "projects",
+      "source_file": "src/components/sections/Projects.jsx",
+      "source_location": "L214"
+    },
+    {
+      "id": "src_components_sections_skills",
+      "label": "Skills.jsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "skills.jsx",
+      "source_file": "src/components/sections/Skills.jsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_sections_skills_skills",
+      "label": "Skills",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "skills",
+      "source_file": "src/components/sections/Skills.jsx",
+      "source_location": "L82"
+    },
+    {
       "id": "src_components_ui_card",
       "label": "Card.jsx",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "card.jsx",
       "source_file": "src/components/ui/Card.jsx",
@@ -601,7 +722,7 @@
       "label": "Card",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "card",
       "source_file": "src/components/ui/Card.jsx",
@@ -612,11 +733,88 @@
       "label": "spring",
       "_origin": "ast",
       "community": 0,
-      "community_name": "Projects.jsx",
+      "community_name": "Home.jsx",
       "file_type": "code",
       "norm_label": "spring",
       "source_file": "src/components/ui/Card.jsx",
       "source_location": "L4"
+    },
+    {
+      "id": "src_lib_data",
+      "label": "data.js",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "data.js",
+      "source_file": "src/lib/data.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_lib_data_aboutcopy",
+      "label": "aboutCopy",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "aboutcopy",
+      "source_file": "src/lib/data.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_lib_data_expertise",
+      "label": "expertise",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "expertise",
+      "source_file": "src/lib/data.js",
+      "source_location": "L126"
+    },
+    {
+      "id": "src_lib_data_hobbies",
+      "label": "hobbies",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "hobbies",
+      "source_file": "src/lib/data.js",
+      "source_location": "L141"
+    },
+    {
+      "id": "src_lib_data_projects",
+      "label": "projects",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "projects",
+      "source_file": "src/lib/data.js",
+      "source_location": "L14"
+    },
+    {
+      "id": "src_lib_data_techcategories",
+      "label": "techCategories",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "techcategories",
+      "source_file": "src/lib/data.js",
+      "source_location": "L107"
+    },
+    {
+      "id": "src_pages_home",
+      "label": "Home.jsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "Home.jsx",
+      "file_type": "code",
+      "norm_label": "home.jsx",
+      "source_file": "src/pages/Home.jsx",
+      "source_location": "L1"
     },
     {
       "id": "package_devdependencies",
@@ -969,116 +1167,6 @@
       "norm_label": "starfieldcanvas",
       "source_file": "src/components/StarfieldCanvas.jsx",
       "source_location": "L136"
-    },
-    {
-      "id": "src_components_scrolltransition",
-      "label": "ScrollTransition.jsx",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "scrolltransition.jsx",
-      "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_scrolltransition_scrolltransition",
-      "label": "ScrollTransition",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "scrolltransition",
-      "source_file": "src/components/ScrollTransition.jsx",
-      "source_location": "L49"
-    },
-    {
-      "id": "src_components_sections_hobbies_hobbies",
-      "label": "Hobbies",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "hobbies",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L158"
-    },
-    {
-      "id": "src_components_sections_projects_projects",
-      "label": "Projects",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "projects",
-      "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L214"
-    },
-    {
-      "id": "src_pages_home",
-      "label": "Home.jsx",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "home.jsx",
-      "source_file": "src/pages/Home.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_sections_hobbies",
-      "label": "Hobbies.jsx",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "hobbies.jsx",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_sections_hobbies_creativebuildtypes",
-      "label": "creativeBuildTypes",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "creativebuildtypes",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L30"
-    },
-    {
-      "id": "src_components_sections_hobbies_gamingfpsfavorites",
-      "label": "gamingFpsFavorites",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "gamingfpsfavorites",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L15"
-    },
-    {
-      "id": "src_components_sections_hobbies_gamingstoryfavorites",
-      "label": "gamingStoryFavorites",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "gamingstoryfavorites",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L7"
-    },
-    {
-      "id": "src_components_sections_hobbies_homelabfocusareas",
-      "label": "homelabFocusAreas",
-      "_origin": "ast",
-      "community": 15,
-      "community_name": "Hobbies.jsx",
-      "file_type": "code",
-      "norm_label": "homelabfocusareas",
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L23"
     },
     {
       "id": "agents_skills_caveman_skill",
@@ -1554,39 +1642,6 @@
       "source_location": "L14"
     },
     {
-      "id": "src_components_layout_navbar",
-      "label": "Navbar.jsx",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "navbar.jsx",
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_layout_navbar_links",
-      "label": "links",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "links",
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L5"
-    },
-    {
-      "id": "src_components_layout_navbar_navbar",
-      "label": "Navbar",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "navbar",
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L165"
-    },
-    {
       "id": "src_components_spacebackground",
       "label": "SpaceBackground.jsx",
       "_origin": "ast",
@@ -1620,39 +1675,6 @@
       "source_location": "L1"
     },
     {
-      "id": "src_lib_constants",
-      "label": "constants.js",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "constants.js",
-      "source_file": "src/lib/constants.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_lib_constants_accent",
-      "label": "ACCENT",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "accent",
-      "source_file": "src/lib/constants.js",
-      "source_location": "L20"
-    },
-    {
-      "id": "src_lib_constants_section_ids",
-      "label": "SECTION_IDS",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "section_ids",
-      "source_file": "src/lib/constants.js",
-      "source_location": "L12"
-    },
-    {
       "id": "src_lib_constants_site",
       "label": "SITE",
       "_origin": "ast",
@@ -1662,17 +1684,6 @@
       "norm_label": "site",
       "source_file": "src/lib/constants.js",
       "source_location": "L1"
-    },
-    {
-      "id": "src_lib_constants_social",
-      "label": "SOCIAL",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "social",
-      "source_file": "src/lib/constants.js",
-      "source_location": "L7"
     },
     {
       "id": "src_main",
@@ -1763,48 +1774,37 @@
       "source_location": "L4"
     },
     {
-      "id": "src_animations_motionvariants_fadeslide",
-      "label": "fadeSlide",
+      "id": "src_components_layout_navbar",
+      "label": "Navbar.jsx",
       "_origin": "ast",
       "community": 6,
       "community_name": "Contact.jsx",
       "file_type": "code",
-      "norm_label": "fadeslide",
-      "source_file": "src/animations/motionVariants.js",
+      "norm_label": "navbar.jsx",
+      "source_file": "src/components/layout/Navbar.jsx",
       "source_location": "L1"
     },
     {
-      "id": "src_animations_motionvariants_staggercontainer",
-      "label": "staggerContainer",
+      "id": "src_components_layout_navbar_links",
+      "label": "links",
       "_origin": "ast",
       "community": 6,
       "community_name": "Contact.jsx",
       "file_type": "code",
-      "norm_label": "staggercontainer",
-      "source_file": "src/animations/motionVariants.js",
-      "source_location": "L11"
+      "norm_label": "links",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L5"
     },
     {
-      "id": "src_components_sections_about",
-      "label": "About.jsx",
+      "id": "src_components_layout_navbar_navbar",
+      "label": "Navbar",
       "_origin": "ast",
       "community": 6,
       "community_name": "Contact.jsx",
       "file_type": "code",
-      "norm_label": "about.jsx",
-      "source_file": "src/components/sections/About.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_sections_about_about",
-      "label": "About",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Contact.jsx",
-      "file_type": "code",
-      "norm_label": "about",
-      "source_file": "src/components/sections/About.jsx",
-      "source_location": "L42"
+      "norm_label": "navbar",
+      "source_file": "src/components/layout/Navbar.jsx",
+      "source_location": "L165"
     },
     {
       "id": "src_components_sections_contact",
@@ -1838,6 +1838,50 @@
       "norm_label": "links",
       "source_file": "src/components/sections/Contact.jsx",
       "source_location": "L22"
+    },
+    {
+      "id": "src_lib_constants",
+      "label": "constants.js",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Contact.jsx",
+      "file_type": "code",
+      "norm_label": "constants.js",
+      "source_file": "src/lib/constants.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_lib_constants_accent",
+      "label": "ACCENT",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Contact.jsx",
+      "file_type": "code",
+      "norm_label": "accent",
+      "source_file": "src/lib/constants.js",
+      "source_location": "L20"
+    },
+    {
+      "id": "src_lib_constants_section_ids",
+      "label": "SECTION_IDS",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Contact.jsx",
+      "file_type": "code",
+      "norm_label": "section_ids",
+      "source_file": "src/lib/constants.js",
+      "source_location": "L12"
+    },
+    {
+      "id": "src_lib_constants_social",
+      "label": "SOCIAL",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Contact.jsx",
+      "file_type": "code",
+      "norm_label": "social",
+      "source_file": "src/lib/constants.js",
+      "source_location": "L7"
     },
     {
       "id": "package",
@@ -1948,94 +1992,6 @@
       "norm_label": "version",
       "source_file": "package.json",
       "source_location": "L4"
-    },
-    {
-      "id": "src_components_sections_skills",
-      "label": "Skills.jsx",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "skills.jsx",
-      "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_sections_skills_skills",
-      "label": "Skills",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "skills",
-      "source_file": "src/components/sections/Skills.jsx",
-      "source_location": "L82"
-    },
-    {
-      "id": "src_lib_data",
-      "label": "data.js",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "data.js",
-      "source_file": "src/lib/data.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_lib_data_aboutcopy",
-      "label": "aboutCopy",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "aboutcopy",
-      "source_file": "src/lib/data.js",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_lib_data_expertise",
-      "label": "expertise",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "expertise",
-      "source_file": "src/lib/data.js",
-      "source_location": "L126"
-    },
-    {
-      "id": "src_lib_data_hobbies",
-      "label": "hobbies",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "hobbies",
-      "source_file": "src/lib/data.js",
-      "source_location": "L141"
-    },
-    {
-      "id": "src_lib_data_projects",
-      "label": "projects",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "projects",
-      "source_file": "src/lib/data.js",
-      "source_location": "L14"
-    },
-    {
-      "id": "src_lib_data_techcategories",
-      "label": "techCategories",
-      "_origin": "ast",
-      "community": 8,
-      "community_name": "Skills.jsx",
-      "file_type": "code",
-      "norm_label": "techcategories",
-      "source_file": "src/lib/data.js",
-      "source_location": "L107"
     },
     {
       "id": "src_components_ui_gloweffect",
@@ -4584,13 +4540,13 @@
     },
     {
       "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_gamingfpsfavorites",
+      "target": "src_components_sections_hobbies_icon",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L15",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -4601,51 +4557,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L158",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_homelabfocusareas",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L23",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_creativebuildtypes",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L30",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_icon",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L37",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_sections_hobbies",
-      "target": "src_components_sections_hobbies_gamingstoryfavorites",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L7",
+      "source_location": "L92",
       "weight": 1.0
     },
     {
@@ -5035,7 +4947,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L158",
+      "source_location": "L92",
       "weight": 1.0
     },
     {
@@ -5172,5 +5084,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3927771acacc5d8b9e66db19a4da20973806e228"
+  "built_at_commit": "d8ad644f44b7c025ed0fcd55a7ea6533a8bf6a03"
 }

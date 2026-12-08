@@ -140,18 +140,21 @@ export const expertise = [
 
 export const hobbies = [
   {
-    title: 'Gaming',
-    copy: 'Story-driven worlds and sharp FPS sessions—great design lessons in pacing and feedback.',
+    title: 'Game On',
+    copy: 'Story-driven worlds, competitive FPS matches and the occasional late-night gaming session. I enjoy both getting lost in a good game and chasing that next win.',
     icon: 'gamepad',
+    into: ['Story Games', 'Valorant', 'PUBG Mobile'],
   },
   {
-    title: 'Home-lab & tinkering',
-    copy: 'Running Linux, CasaOS, Docker containers, Minecraft servers, and automated rclone backups.',
+    title: 'Always Tinkering',
+    copy: 'I love experimenting with setups, breaking things, fixing them and finding ways to make them work better. My curiosity doesn\'t really stop when I close my code editor.',
     icon: 'server',
+    into: ['Linux Homelabs', 'Docker & CasaOS', 'Self-hosting & Minecraft Servers'],
   },
   {
-    title: 'Creative builds',
-    copy: 'Side projects that mix code, visuals, and play—where ideas get room to breathe.',
-    icon: 'spark',
+    title: 'Beyond the Screen',
+    copy: 'There\'s more to life than a screen. I enjoy travelling, capturing moments through photography and anything that brings out my competitive side.',
+    icon: 'compass',
+    into: ['Travel', 'Photography', 'Table Tennis'],
   },
 ]

@@ -4,36 +4,6 @@ import { hobbies } from '../../lib/data'
 import { SECTION_IDS } from '../../lib/constants'
 import { fadeSlide, staggerContainer } from '../../animations/motionVariants'
 
-const gamingStoryFavorites = [
-  'Elden Ring',
-  'Prince of Persia (whole series)',
-  'God of War series',
-  'Spider-Man series',
-  'Call of Duty series (especially COD 2 & MW2)',
-]
-
-const gamingFpsFavorites = [
-  'Valorant',
-  'CS2 and CS:GO',
-  'Battlefield',
-  'Warzone',
-  'PUBG PC',
-]
-
-const homelabFocusAreas = [
-  'Linux environments & CasaOS',
-  'Dockerized self-hosted services',
-  'Custom Minecraft servers',
-  'Automated rclone backup workflows',
-]
-
-const creativeBuildTypes = [
-  'Experimental landing pages with custom interactions',
-  'Canvas/WebGL visual concepts and particle scenes',
-  'Micro-product ideas with polished UI systems',
-  'Game-inspired interface prototypes',
-]
-
 function Icon({ name }) {
   const common = 'h-6 w-6 text-[color:var(--section-accent-soft)]'
   if (name === 'gamepad') {
@@ -56,7 +26,8 @@ function Icon({ name }) {
   }
   return (
     <svg className={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-      <path d="M12 3l1.8 5.5H19l-4.5 3.3 1.7 5.2L12 15.8 7.8 13.9l1.7-5.2L5 8.5h5.2L12 3z" strokeLinejoin="round" />
+      <circle cx="12" cy="12" r="9" />
+      <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" strokeLinejoin="round" />
     </svg>
   )
 }
@@ -83,12 +54,7 @@ function HobbiesComponent() {
           viewport={{ once: true, margin: '-10%' }}
           className="mt-12 grid items-stretch gap-5 md:grid-cols-3"
         >
-          {hobbies.map((h) => {
-            const isGaming = h.title.toLowerCase() === 'gaming'
-            const isHomelab = h.title.toLowerCase() === 'home-lab & tinkering'
-            const isCreative = h.title.toLowerCase() === 'creative builds'
-
-            return (
+          {hobbies.map((h) => (
             <motion.article
               key={h.title}
               variants={fadeSlide}
@@ -105,50 +71,18 @@ function HobbiesComponent() {
               <h3 className="text-lg font-semibold text-[var(--text-strong)]">{h.title}</h3>
               <p className="readable-copy text-sm leading-relaxed">{h.copy}</p>
 
-              <div className="mt-auto border-t border-white/10 pt-4">
-                {isGaming ? (
-                  <>
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                      Favorite story mode games
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                      {gamingStoryFavorites.join(' • ')}
-                    </p>
-
-                    <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                      FPS games
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                      {gamingFpsFavorites.join(' • ')}
-                    </p>
-                  </>
-                ) : null}
-
-                {isHomelab ? (
-                  <>
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                      What I run &amp; automate
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                      {homelabFocusAreas.join(' • ')}
-                    </p>
-                  </>
-                ) : null}
-
-                {isCreative ? (
-                  <>
-                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                      Build directions I enjoy
-                    </p>
-                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                      {creativeBuildTypes.join(' • ')}
-                    </p>
-                  </>
-                ) : null}
-              </div>
+              {h.into?.length ? (
+                <div className="mt-auto border-t border-white/10 pt-4">
+                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                    Into
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                    {h.into.join(' • ')}
+                  </p>
+                </div>
+              ) : null}
             </motion.article>
-            )
-          })}
+          ))}
         </motion.div>
       </div>
     </section>

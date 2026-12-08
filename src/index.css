@@ -126,8 +126,8 @@
   .glass {
     position: relative;
     background:
-      radial-gradient(110% 85% at 18% 0%, rgb(var(--section-accent-rgb) / 0.09), transparent 70%),
-      radial-gradient(95% 90% at 50% 50%, rgb(5 5 6 / 0.55) 45%, transparent 100%);
+      radial-gradient(75% 65% at 30% 42%, rgb(var(--section-accent-rgb) / 0.08), transparent 100%),
+      radial-gradient(85% 80% at 50% 50%, rgb(5 5 6 / 0.5) 35%, transparent 100%);
   }
 
   .glass-strong {
@@ -152,32 +152,16 @@
 
   .section-shell {
     position: relative;
-    border-radius: 1.5rem;
-    background: radial-gradient(95% 90% at 35% 40%, rgb(5 5 6 / 0.55) 40%, transparent 100%);
+    background:
+      radial-gradient(70% 70% at 28% 50%, rgb(var(--section-accent-rgb) / 0.09), transparent 100%),
+      radial-gradient(85% 85% at 50% 50%, rgb(5 5 6 / 0.5) 35%, transparent 100%);
   }
 
   .about-panel {
     position: relative;
-    border-radius: 1.5rem;
     background:
-      radial-gradient(110% 85% at 15% 15%, rgb(var(--section-accent-rgb) / 0.1), transparent 68%),
-      radial-gradient(95% 90% at 50% 50%, rgb(5 5 6 / 0.58) 45%, transparent 100%);
-  }
-
-  .theme-about .about-panel::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: radial-gradient(120% 85% at 10% 0%, rgb(var(--section-accent-rgb) / 0.14), transparent 72%);
-  }
-
-  .section-shell::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
-    background: radial-gradient(110% 80% at 16% 20%, rgb(var(--section-accent-rgb) / 0.11), transparent 72%);
+      radial-gradient(68% 68% at 24% 48%, rgb(var(--section-accent-rgb) / 0.12), transparent 100%),
+      radial-gradient(88% 85% at 50% 50%, rgb(5 5 6 / 0.52) 35%, transparent 100%);
   }
 
   .section-kicker {

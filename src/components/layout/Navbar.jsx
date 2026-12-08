@@ -137,13 +137,19 @@ function NavbarComponent() {
                     isActive ? 'text-[var(--text-strong)]' : 'text-[var(--text-muted)] hover:text-[var(--text-soft)]'
                   }`}
                 >
-                  <span className="relative z-10">{l.label}</span>
+                  <span
+                    className={`relative z-10 ${
+                      isActive ? 'drop-shadow-[0_0_12px_rgb(var(--section-accent-rgb)/0.75)]' : ''
+                    }`}
+                  >
+                    {l.label}
+                  </span>
                   {!isActive ? (
-                    <span className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[rgb(var(--section-accent-rgb)/0.08)] opacity-0 shadow-[0_0_16px_rgb(var(--section-accent-rgb)/0.18)] transition-opacity duration-300 group-hover:opacity-100" />
+                    <span className="pointer-events-none absolute -inset-x-1 -inset-y-1 -z-10 bg-[radial-gradient(closest-side,rgb(var(--section-accent-rgb)/0.25),transparent)] opacity-0 blur-md transition-opacity duration-300 group-hover:opacity-100" />
                   ) : (
                     <motion.span
                       layoutId="nav-active-glow"
-                      className="pointer-events-none absolute inset-0 -z-10 rounded-full bg-[rgb(var(--section-accent-rgb)/0.14)] shadow-[0_0_22px_rgb(var(--section-accent-rgb)/0.34),0_0_0_1px_rgb(var(--section-accent-rgb)/0.26)_inset]"
+                      className="pointer-events-none absolute -inset-x-2 -inset-y-1.5 -z-10 bg-[radial-gradient(closest-side,rgb(var(--section-accent-rgb)/0.45),transparent)] blur-md"
                       transition={{ type: 'spring', stiffness: 420, damping: 34 }}
                     />
                   )}

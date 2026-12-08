@@ -8,7 +8,7 @@ import { modalBackdrop, modalPanel } from '../../animations/motionVariants'
 function ProjectCard({ project, onOpen, featured }) {
   return (
     <Card
-      className={`group relative cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-5 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-7 lg:p-8 overflow-hidden`}
+      className={`group relative h-full cursor-pointer border ${featured ? 'border-white/15 bg-[#111113]/92 sm:col-span-2 shadow-[0_0_30px_rgb(var(--section-accent-rgb)/0.08)]' : 'border-white/8 bg-[#111113]/82'} p-5 transition-[transform,box-shadow,border-color,background-color] duration-400 hover:-translate-y-1 sm:p-7 lg:p-8 overflow-hidden`}
       whileHover={{
         y: -6,
         boxShadow:
@@ -25,21 +25,23 @@ function ProjectCard({ project, onOpen, featured }) {
         }
       }}
     >
-      <div className="relative flex flex-col gap-4">
-        <div>
-          <h3 className={`${featured ? 'text-2xl sm:text-3xl' : 'text-xl'} font-semibold tracking-tight text-[var(--text-strong)] group-hover:text-white transition-colors duration-300`}>{project.name}</h3>
-          <p className={`readable-copy ${featured ? 'mt-3 text-base text-[var(--section-accent-soft)]' : 'mt-2 text-sm'}`}>{project.tagline}</p>
+      <div className="relative flex h-full flex-col justify-between gap-4">
+        <div className="space-y-4">
+          <div>
+            <h3 className={`${featured ? 'text-2xl sm:text-3xl' : 'text-xl'} font-semibold tracking-tight text-[var(--text-strong)] group-hover:text-white transition-colors duration-300`}>{project.name}</h3>
+            <p className={`readable-copy ${featured ? 'mt-3 text-base text-[var(--section-accent-soft)]' : 'mt-2 text-sm'}`}>{project.tagline}</p>
+          </div>
+          <ul className="flex flex-wrap gap-2">
+            {project.stack.map((t) => (
+              <li
+                key={t}
+                className="rounded-full border border-white/10 bg-[#09090b]/70 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-[var(--text-soft)]"
+              >
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
-        <ul className="flex flex-wrap gap-2">
-          {project.stack.map((t) => (
-            <li
-              key={t}
-              className="rounded-full border border-white/10 bg-[#09090b]/70 px-3 py-1 text-[11px] font-medium uppercase tracking-wider text-[var(--text-soft)]"
-            >
-              {t}
-            </li>
-          ))}
-        </ul>
         <span className="section-kicker text-xs font-medium">Open detail →</span>
       </div>
     </Card>
@@ -71,7 +73,7 @@ function ProjectsComponent() {
       className="theme-projects relative px-4 py-[var(--spacing-section)] sm:px-8"
     >
       <div className="mx-auto max-w-6xl">
-        <div data-reveal className="section-shell max-w-2xl p-6 sm:p-8">
+        <div data-reveal className="section-shell w-full p-6 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Selected work</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
             Projects with depth

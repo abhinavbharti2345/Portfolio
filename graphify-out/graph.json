@@ -73,7 +73,7 @@
       "file_type": "code",
       "norm_label": "projectscomponent()",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L51"
+      "source_location": "L53"
     },
     {
       "id": "src_components_sections_skills_skillscomponent",
@@ -671,7 +671,7 @@
       "file_type": "code",
       "norm_label": "memoprojectcard",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49"
+      "source_location": "L51"
     },
     {
       "id": "src_components_sections_projects_projects",
@@ -682,7 +682,7 @@
       "file_type": "code",
       "norm_label": "projects",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306"
+      "source_location": "L308"
     },
     {
       "id": "src_components_sections_skills",
@@ -1804,7 +1804,7 @@
       "file_type": "code",
       "norm_label": "navbar",
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L220"
+      "source_location": "L226"
     },
     {
       "id": "src_components_sections_contact",
@@ -4469,7 +4469,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L220",
+      "source_location": "L226",
       "weight": 1.0
     },
     {
@@ -4568,7 +4568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306",
+      "source_location": "L308",
       "weight": 1.0
     },
     {
@@ -4579,7 +4579,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -4887,7 +4887,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L220",
+      "source_location": "L226",
       "weight": 1.0
     },
     {
@@ -4959,7 +4959,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L306",
+      "source_location": "L308",
       "weight": 1.0
     },
     {
@@ -4971,7 +4971,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -5084,5 +5084,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8159de12d34004a588805eb225e96f989f3eb70b"
+  "built_at_commit": "6b37cb958fd72ea263934a2b7fc388d815437320"
 }

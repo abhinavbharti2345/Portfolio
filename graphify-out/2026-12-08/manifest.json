@@ -102,9 +102,9 @@
     "semantic_hash": "568c093552684631e1e6a17ffaa32f04"
   },
   "src/components/layout/Navbar.jsx": {
-    "mtime": 1796721109.4915583,
-    "seen": 1796721113.9275234,
-    "ast_hash": "5b8e037d22c774a0d3a0c6d8117c9e7f",
+    "mtime": 1796721663.6298792,
+    "seen": 1796721667.9088078,
+    "ast_hash": "d3502fa34e78a406da5369eb922a0c9f",
     "semantic_hash": ""
   },
   "src/components/sections/About.jsx": {
@@ -126,21 +126,21 @@
     "semantic_hash": "f3abad1744028fea2f2cda3166c0989f"
   },
   "src/components/sections/Hobbies.jsx": {
-    "mtime": 1796721166.490374,
-    "seen": 1796721170.6149395,
-    "ast_hash": "b621fda9a22e330fe01d319888d1fb45",
+    "mtime": 1796721704.8833365,
+    "seen": 1796721709.040402,
+    "ast_hash": "8361f452b4b884660a78523894dba168",
     "semantic_hash": ""
   },
   "src/components/sections/Projects.jsx": {
-    "mtime": 1796721420.8660898,
-    "seen": 1796721425.0937371,
-    "ast_hash": "3642688e9cea468f4e98c6e1e6f06f84",
+    "mtime": 1796721704.9971592,
+    "seen": 1796721709.0404048,
+    "ast_hash": "efdeba180a122d4908f8635d955f9350",
     "semantic_hash": ""
   },
   "src/components/sections/Skills.jsx": {
-    "mtime": 1796721166.3663645,
-    "seen": 1796721170.6149404,
-    "ast_hash": "e04d830950286b22123892349af45c14",
+    "mtime": 1796721620.0503852,
+    "seen": 1796721624.1592987,
+    "ast_hash": "530c5351363f01859c3769b27d50fea8",
     "semantic_hash": ""
   },
   "src/components/ui/Button.jsx": {

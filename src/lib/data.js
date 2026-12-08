@@ -149,7 +149,7 @@ export const hobbies = [
     title: 'Always Tinkering',
     copy: 'I love experimenting with setups, breaking things, fixing them and finding ways to make them work better. My curiosity doesn\'t really stop when I close my code editor.',
     icon: 'server',
-    into: ['Linux Homelabs', 'Docker & CasaOS', 'Self-hosting & Minecraft Servers'],
+    into: ['Linux Homelabs', 'Docker & CasaOS', 'Minecraft Servers'],
   },
   {
     title: 'Beyond the Screen',

@@ -39,7 +39,7 @@ function HobbiesComponent() {
       className="theme-hobbies relative flex min-h-0 items-center px-4 py-16 sm:min-h-[100svh] sm:px-8 sm:py-[var(--spacing-section)]"
     >
       <div className="mx-auto w-full max-w-6xl">
-        <div data-reveal className="section-shell max-w-2xl p-6 sm:p-8">
+        <div data-reveal className="section-shell w-full p-6 sm:p-8">
           <p className="section-kicker text-xs font-medium uppercase tracking-[0.28em]">Beyond the code</p>
           <h2 className="mt-4 text-3xl font-semibold tracking-tight text-[var(--text-strong)] sm:text-4xl lg:text-5xl">
             Personality & play
@@ -72,7 +72,7 @@ function HobbiesComponent() {
               <p className="readable-copy text-sm leading-relaxed">{h.copy}</p>
 
               {h.into?.length ? (
-                <div className="mt-auto border-t border-white/10 pt-4">
+                <div className="border-t border-white/10 pt-4">
                   <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
                     Into
                   </p>

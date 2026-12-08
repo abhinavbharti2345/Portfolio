@@ -19,7 +19,7 @@ export const projects = [
     description:
       'Tracks daily safe-to-spend pacing, custom budget cycles with automatic surplus/deficit rollovers, shared IOUs, and multi-payer groups across Web and Android with Supabase RLS cloud sync.',
     stack: ['React 19', 'TypeScript', 'Zustand', 'Supabase', 'Capacitor 8', 'Tailwind'],
-    liveUrl: '', // TODO: add live URL
+    liveUrl: 'https://pace-wise-one.vercel.app',
     repoUrl: 'https://github.com/abhinavbharti2345/PaceWise',
     ctaLabel: 'Open Live App',
     accent: 'from-sky-500/22 to-blue-500/10',
@@ -31,7 +31,7 @@ export const projects = [
     description:
       'Ingests video, audio, images, and PDFs into structured, provenance-tracked evidence objects, links cross-modal relationships in a graph, and answers queries with cited multi-modal proof.',
     stack: ['Python', 'FastAPI', 'Qdrant', 'Groq LLM', 'React', 'PostgreSQL'],
-    liveUrl: '', // TODO: add live URL
+    liveUrl: 'https://multi-model-rag-blush.vercel.app',
     repoUrl: 'https://github.com/abhinavbharti2345/MultiModel_RAG',
     ctaLabel: 'Open Live App',
     accent: 'from-sky-500/22 to-cyan-500/10',

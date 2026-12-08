@@ -25,10 +25,6 @@ function ProjectCard({ project, onOpen, featured }) {
         }
       }}
     >
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.03),transparent_35%)]"
-      />
       <div className="relative flex flex-col gap-4">
         <div>
           <h3 className={`${featured ? 'text-2xl sm:text-3xl' : 'text-xl'} font-semibold tracking-tight text-[var(--text-strong)] group-hover:text-white transition-colors duration-300`}>{project.name}</h3>

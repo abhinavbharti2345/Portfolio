@@ -313,7 +313,7 @@
       "file_type": "code",
       "norm_label": "navbarcomponent()",
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L15"
+      "source_location": "L13"
     },
     {
       "id": "src_components_spacebackground_spacebackgroundcomponent",
@@ -993,17 +993,6 @@
       "source_location": "L49"
     },
     {
-      "id": "src_components_sections_contact_contact",
-      "label": "Contact",
-      "_origin": "ast",
-      "community": 14,
-      "community_name": "Home.jsx",
-      "file_type": "code",
-      "norm_label": "contact",
-      "source_file": "src/components/sections/Contact.jsx",
-      "source_location": "L87"
-    },
-    {
       "id": "src_components_sections_hobbies_hobbies",
       "label": "Hobbies",
       "_origin": "ast",
@@ -1595,18 +1584,7 @@
       "file_type": "code",
       "norm_label": "navbar",
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L139"
-    },
-    {
-      "id": "src_components_layout_navbar_navids",
-      "label": "navIds",
-      "_origin": "ast",
-      "community": 4,
-      "community_name": "App.jsx",
-      "file_type": "code",
-      "norm_label": "navids",
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L13"
+      "source_location": "L165"
     },
     {
       "id": "src_components_spacebackground",
@@ -1684,6 +1662,17 @@
       "norm_label": "site",
       "source_file": "src/lib/constants.js",
       "source_location": "L1"
+    },
+    {
+      "id": "src_lib_constants_social",
+      "label": "SOCIAL",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "App.jsx",
+      "file_type": "code",
+      "norm_label": "social",
+      "source_file": "src/lib/constants.js",
+      "source_location": "L7"
     },
     {
       "id": "src_main",
@@ -1829,6 +1818,17 @@
       "source_location": "L1"
     },
     {
+      "id": "src_components_sections_contact_contact",
+      "label": "Contact",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "Contact.jsx",
+      "file_type": "code",
+      "norm_label": "contact",
+      "source_file": "src/components/sections/Contact.jsx",
+      "source_location": "L87"
+    },
+    {
       "id": "src_components_sections_contact_links",
       "label": "links",
       "_origin": "ast",
@@ -1838,17 +1838,6 @@
       "norm_label": "links",
       "source_file": "src/components/sections/Contact.jsx",
       "source_location": "L22"
-    },
-    {
-      "id": "src_lib_constants_social",
-      "label": "SOCIAL",
-      "_origin": "ast",
-      "community": 6,
-      "community_name": "Contact.jsx",
-      "file_type": "code",
-      "norm_label": "social",
-      "source_file": "src/lib/constants.js",
-      "source_location": "L7"
     },
     {
       "id": "package",
@@ -4518,24 +4507,13 @@
     },
     {
       "source": "src_components_layout_navbar",
-      "target": "src_components_layout_navbar_navids",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L13",
-      "weight": 1.0
-    },
-    {
-      "source": "src_components_layout_navbar",
       "target": "src_components_layout_navbar_navbar",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L139",
+      "source_location": "L165",
       "weight": 1.0
     },
     {
@@ -4997,7 +4975,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/layout/Navbar.jsx",
-      "source_location": "L139",
+      "source_location": "L165",
       "weight": 1.0
     },
     {
@@ -5194,5 +5172,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ab6aedf7bd0afa50a300fc4d74c08c8aa26bf573"
+  "built_at_commit": "a0c47ab36f8e49cd7d6c167f44ffbc9f65976d6d"
 }

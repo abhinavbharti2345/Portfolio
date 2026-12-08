@@ -132,9 +132,9 @@
     "semantic_hash": "3ac8d4d376fec32a0c603383e4fd3493"
   },
   "src/components/sections/Projects.jsx": {
-    "mtime": 1796720082.2664812,
-    "seen": 1796720092.9344265,
-    "ast_hash": "7f5c0843de0893b10ff37d2a9e73d3ba",
+    "mtime": 1796720167.9101915,
+    "seen": 1796720172.0598023,
+    "ast_hash": "c7a86ab176cf6a702f0d1e34991252d7",
     "semantic_hash": ""
   },
   "src/components/sections/Skills.jsx": {

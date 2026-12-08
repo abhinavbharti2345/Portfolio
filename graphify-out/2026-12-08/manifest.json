@@ -66,10 +66,10 @@
     "semantic_hash": ""
   },
   "src/components/Hero.jsx": {
-    "mtime": 1783672387.4163692,
-    "seen": 1796719230.3749332,
-    "ast_hash": "c80a2b4acb73abf7e28dc31d5b910935",
-    "semantic_hash": "c80a2b4acb73abf7e28dc31d5b910935"
+    "mtime": 1796721109.3895357,
+    "seen": 1796721113.9275165,
+    "ast_hash": "266e789afb33e0d751ccc09fd81f1639",
+    "semantic_hash": ""
   },
   "src/components/ParticleCanvas.jsx": {
     "mtime": 1783672387.4163692,
@@ -102,21 +102,21 @@
     "semantic_hash": "568c093552684631e1e6a17ffaa32f04"
   },
   "src/components/layout/Navbar.jsx": {
-    "mtime": 1796720081.956173,
-    "seen": 1796720092.9344199,
-    "ast_hash": "62cba841e11e127a0980abf2cbfb21a6",
+    "mtime": 1796721109.4915583,
+    "seen": 1796721113.9275234,
+    "ast_hash": "5b8e037d22c774a0d3a0c6d8117c9e7f",
     "semantic_hash": ""
   },
   "src/components/sections/About.jsx": {
-    "mtime": 1796720642.7686038,
-    "seen": 1796720646.9522917,
-    "ast_hash": "7a6fac7cbdbf576f68969d4eda22e956",
+    "mtime": 1796721166.1716063,
+    "seen": 1796721170.6149364,
+    "ast_hash": "d2752d8075325f224436477c1bb4f4e9",
     "semantic_hash": ""
   },
   "src/components/sections/Contact.jsx": {
-    "mtime": 1796720296.8333466,
-    "seen": 1796720300.9219913,
-    "ast_hash": "23143b7b8e89431936d6ad6855ac54c6",
+    "mtime": 1796721166.5973072,
+    "seen": 1796721170.6149375,
+    "ast_hash": "4439d75407cc68bea36ccbcbbc8bb579",
     "semantic_hash": ""
   },
   "src/components/sections/Hero.jsx": {
@@ -126,21 +126,21 @@
     "semantic_hash": "f3abad1744028fea2f2cda3166c0989f"
   },
   "src/components/sections/Hobbies.jsx": {
-    "mtime": 1796720963.0300066,
-    "seen": 1796720967.076967,
-    "ast_hash": "d1eeb9ba73943e8b12b20a88bd816ae1",
+    "mtime": 1796721166.490374,
+    "seen": 1796721170.6149395,
+    "ast_hash": "b621fda9a22e330fe01d319888d1fb45",
     "semantic_hash": ""
   },
   "src/components/sections/Projects.jsx": {
-    "mtime": 1796720167.9101915,
-    "seen": 1796720172.0598023,
-    "ast_hash": "c7a86ab176cf6a702f0d1e34991252d7",
+    "mtime": 1796721395.7520268,
+    "seen": 1796721399.935372,
+    "ast_hash": "48c904abb0c89eed67f6bf664ecf42df",
     "semantic_hash": ""
   },
   "src/components/sections/Skills.jsx": {
-    "mtime": 1796720560.1608946,
-    "seen": 1796720564.2757163,
-    "ast_hash": "9e5763b1d2930fce216f141d1617d0cf",
+    "mtime": 1796721166.3663645,
+    "seen": 1796721170.6149404,
+    "ast_hash": "e04d830950286b22123892349af45c14",
     "semantic_hash": ""
   },
   "src/components/ui/Button.jsx": {

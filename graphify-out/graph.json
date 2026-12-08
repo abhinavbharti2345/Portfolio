@@ -682,7 +682,7 @@
       "file_type": "code",
       "norm_label": "projects",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L214"
+      "source_location": "L306"
     },
     {
       "id": "src_components_sections_skills",
@@ -4568,7 +4568,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L214",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
@@ -4959,7 +4959,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Projects.jsx",
-      "source_location": "L214",
+      "source_location": "L306",
       "weight": 1.0
     },
     {
@@ -5084,5 +5084,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "8559793ffd07a3ff55bd45d81e9fd012b9979abc"
+  "built_at_commit": "92ae4d3b6eab35d3dc90468bdd39a1b12f95576e"
 }

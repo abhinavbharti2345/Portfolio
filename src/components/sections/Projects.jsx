@@ -50,6 +50,7 @@ const MemoProjectCard = memo(ProjectCard)
 
 function ProjectsComponent() {
   const [active, setActive] = useState(null)
+  const [expandedMobileId, setExpandedMobileId] = useState(null)
 
   const close = useCallback(() => setActive(null), [])
 
@@ -80,7 +81,98 @@ function ProjectsComponent() {
           </p>
         </div>
 
-        <div className="perspective-[1400px] mt-10 grid gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-2">
+        <div className="mt-8 flex flex-col gap-3 sm:hidden">
+          {list.map((p) => {
+            const isExpanded = expandedMobileId === p.id
+            return (
+              <div
+                key={p.id}
+                className={`rounded-2xl border transition-colors ${
+                  isExpanded
+                    ? 'border-[rgb(var(--section-accent-rgb)/0.38)] bg-[#111113]/95'
+                    : 'border-white/8 bg-[#111113]/85'
+                }`}
+              >
+                <button
+                  type="button"
+                  onClick={() => setExpandedMobileId((prev) => (prev === p.id ? null : p.id))}
+                  aria-expanded={isExpanded}
+                  className="w-full px-4 py-3.5 text-left"
+                >
+                  <div className="min-w-0">
+                    <h3 className="truncate text-base font-semibold tracking-tight text-[var(--text-strong)]">
+                      {p.name}
+                    </h3>
+                    <p className="mt-1 truncate text-xs text-[var(--text-soft)]">{p.tagline}</p>
+                  </div>
+                </button>
+
+                <AnimatePresence initial={false}>
+                  {isExpanded ? (
+                    <motion.div
+                      initial={{ opacity: 0, height: 0 }}
+                      animate={{ opacity: 1, height: 'auto' }}
+                      exit={{ opacity: 0, height: 0 }}
+                      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+                      className="overflow-hidden"
+                    >
+                      <div className="space-y-4 border-t border-white/8 px-4 pb-4 pt-3">
+                        <p className="text-xs leading-relaxed text-zinc-300">{p.description}</p>
+
+                        <ul className="flex flex-wrap gap-1.5">
+                          {p.stack.map((t) => (
+                            <li
+                              key={t}
+                              className="rounded-full border border-white/10 bg-[#09090b]/70 px-2.5 py-0.5 text-[10px] font-medium uppercase tracking-wider text-[var(--text-soft)]"
+                            >
+                              {t}
+                            </li>
+                          ))}
+                        </ul>
+
+                        {(p.liveUrl || p.repoUrl || p.extendedDetails) ? (
+                          <div className="flex flex-wrap gap-2 pt-1">
+                            {p.liveUrl ? (
+                              <a
+                                href={p.liveUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-flex items-center rounded-full border border-white/12 bg-white/6 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--text-strong)] transition hover:border-[rgb(var(--section-accent-rgb)/0.55)]"
+                              >
+                                {p.ctaLabel || 'Open Live Site'}
+                              </a>
+                            ) : null}
+                            {p.repoUrl ? (
+                              <a
+                                href={p.repoUrl}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="inline-flex items-center rounded-full border border-white/12 bg-white/4 px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-zinc-300 transition hover:border-white/25 hover:text-white"
+                              >
+                                GitHub →
+                              </a>
+                            ) : null}
+                            {p.extendedDetails ? (
+                              <button
+                                type="button"
+                                onClick={() => setActive(p)}
+                                className="inline-flex items-center rounded-full border border-[rgb(var(--section-accent-rgb)/0.35)] bg-[rgb(var(--section-accent-rgb)/0.1)] px-3.5 py-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--section-accent-soft)]"
+                              >
+                                Case study →
+                              </button>
+                            ) : null}
+                          </div>
+                        ) : null}
+                      </div>
+                    </motion.div>
+                  ) : null}
+                </AnimatePresence>
+              </div>
+            )
+          })}
+        </div>
+
+        <div className="perspective-[1400px] hidden sm:mt-14 sm:grid sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-2">
           {list.map((p) => (
             <MemoProjectCard key={p.id} project={p} onOpen={setActive} />
           ))}

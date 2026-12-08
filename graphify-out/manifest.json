@@ -66,10 +66,10 @@
     "semantic_hash": ""
   },
   "src/components/Hero.jsx": {
-    "mtime": 1783672387.4163692,
-    "seen": 1796719230.3749332,
-    "ast_hash": "c80a2b4acb73abf7e28dc31d5b910935",
-    "semantic_hash": "c80a2b4acb73abf7e28dc31d5b910935"
+    "mtime": 1796721109.3895357,
+    "seen": 1796721113.9275165,
+    "ast_hash": "266e789afb33e0d751ccc09fd81f1639",
+    "semantic_hash": ""
   },
   "src/components/ParticleCanvas.jsx": {
     "mtime": 1783672387.4163692,
@@ -102,9 +102,9 @@
     "semantic_hash": "568c093552684631e1e6a17ffaa32f04"
   },
   "src/components/layout/Navbar.jsx": {
-    "mtime": 1796720081.956173,
-    "seen": 1796720092.9344199,
-    "ast_hash": "62cba841e11e127a0980abf2cbfb21a6",
+    "mtime": 1796721109.4915583,
+    "seen": 1796721113.9275234,
+    "ast_hash": "5b8e037d22c774a0d3a0c6d8117c9e7f",
     "semantic_hash": ""
   },
   "src/components/sections/About.jsx": {

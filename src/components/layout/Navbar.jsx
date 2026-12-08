@@ -1,5 +1,5 @@
 import { memo, useCallback, useEffect, useState } from 'react'
-import { motion } from 'framer-motion'
+import { AnimatePresence, motion } from 'framer-motion'
 import { SECTION_IDS } from '../../lib/constants'
 
 const links = [
@@ -13,6 +13,7 @@ const links = [
 function NavbarComponent() {
   const [scrolled, setScrolled] = useState(false)
   const [active, setActive] = useState('top')
+  const [menuOpen, setMenuOpen] = useState(false)
 
   const handleLogoClick = useCallback((e) => {
     e.preventDefault()
@@ -151,13 +152,67 @@ function NavbarComponent() {
             )
           })}
         </ul>
-        <a
-          href={`#${SECTION_IDS.contact}`}
-          className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:text-white md:hidden"
-        >
-          Connect
-        </a>
+        <div className="flex items-center gap-2 md:hidden">
+          <a
+            href={`#${SECTION_IDS.contact}`}
+            onClick={() => setMenuOpen(false)}
+            className="rounded-full border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-medium text-zinc-200 transition hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:text-white"
+          >
+            Connect
+          </a>
+          <button
+            type="button"
+            onClick={() => setMenuOpen((o) => !o)}
+            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={menuOpen}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-white/10 bg-white/5 text-zinc-200 transition hover:border-white/25 hover:text-white"
+          >
+            <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden>
+              {menuOpen ? (
+                <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+              ) : (
+                <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />
+              )}
+            </svg>
+          </button>
+        </div>
       </nav>
+
+      <AnimatePresence>
+        {menuOpen ? (
+          <motion.div
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+            className="mx-auto mt-2 max-w-6xl rounded-2xl border border-white/[0.08] bg-[#0a0a0c]/92 p-3 shadow-[0_16px_40px_rgba(0,0,0,0.5)] backdrop-blur-xl md:hidden"
+          >
+            <ul className="flex flex-col gap-1">
+              {links.map((l) => {
+                const isActive = active === l.id
+                return (
+                  <li key={l.id}>
+                    <a
+                      href={`#${l.id}`}
+                      onClick={() => setMenuOpen(false)}
+                      className={`flex items-center justify-between rounded-xl px-4 py-2.5 text-xs font-medium uppercase tracking-[0.16em] transition-colors ${
+                        isActive
+                          ? 'bg-white/[0.07] text-[var(--text-strong)]'
+                          : 'text-[var(--text-muted)] hover:bg-white/[0.04] hover:text-[var(--text-soft)]'
+                      }`}
+                    >
+                      <span>{l.label}</span>
+                      {isActive ? (
+                        <span className="h-1.5 w-1.5 rounded-full bg-[rgb(var(--section-accent-rgb))]" />
+                      ) : null}
+                    </a>
+                  </li>
+                )
+              })}
+            </ul>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
     </motion.header>
   )
 }

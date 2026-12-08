@@ -1001,7 +1001,7 @@
       "file_type": "code",
       "norm_label": "hobbies",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L191"
+      "source_location": "L158"
     },
     {
       "id": "src_components_sections_projects_projects",
@@ -4601,7 +4601,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L191",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -5035,7 +5035,7 @@
       "confidence_score": 0.85,
       "context": "argument",
       "source_file": "src/components/sections/Hobbies.jsx",
-      "source_location": "L191",
+      "source_location": "L158",
       "weight": 1.0
     },
     {
@@ -5172,5 +5172,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "96c4bd641efffa0152a284d3db1b01093681bf96"
+  "built_at_commit": "3927771acacc5d8b9e66db19a4da20973806e228"
 }

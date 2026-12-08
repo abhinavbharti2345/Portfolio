@@ -36,16 +36,16 @@ function SkillsComponent() {
           </p>
         </div>
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+        <div className="mt-14 grid gap-8 lg:grid-cols-2 lg:items-stretch lg:gap-10">
           <motion.div
             variants={staggerContainer}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: '-12%' }}
-            className="glass rounded-3xl p-6 sm:p-8"
+            className="glass flex h-full flex-col justify-between rounded-3xl p-6 sm:p-8"
           >
             <h3 className="text-sm font-semibold uppercase tracking-[0.2em] text-zinc-400">Technologies</h3>
-            <div className="mt-8 space-y-8">
+            <div className="mt-7 space-y-6">
               {techCategories.map((category) => (
                 <motion.div key={category.name} variants={fadeSlide}>
                   <TechCategory category={category} />
@@ -59,14 +59,14 @@ function SkillsComponent() {
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, margin: '-12%' }}
-            className="space-y-4"
+            className="flex h-full flex-col gap-4"
           >
             {expertise.map((exp) => (
               <motion.div
                 key={exp.title}
                 variants={fadeSlide}
                 whileHover={{ y: -3, transition: { type: 'spring', stiffness: 320, damping: 22 } }}
-                className="rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.09] to-transparent p-6 shadow-[0_24px_80px_rgba(0,0,0,0.4)] sm:p-7"
+                className="flex flex-1 flex-col justify-center rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.09] to-transparent p-6 shadow-[0_24px_80px_rgba(0,0,0,0.4)] sm:p-7"
               >
                 <h3 className="text-lg font-semibold text-[var(--text-strong)]">{exp.title}</h3>
                 <p className="readable-copy mt-3 text-sm leading-relaxed">{exp.detail}</p>

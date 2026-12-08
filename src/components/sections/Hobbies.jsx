@@ -1,5 +1,5 @@
-import { memo, useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import { memo } from 'react'
+import { motion } from 'framer-motion'
 import { hobbies } from '../../lib/data'
 import { SECTION_IDS } from '../../lib/constants'
 import { fadeSlide, staggerContainer } from '../../animations/motionVariants'
@@ -62,8 +62,6 @@ function Icon({ name }) {
 }
 
 function HobbiesComponent() {
-  const [expandedCard, setExpandedCard] = useState(null)
-
   return (
     <section
       id={SECTION_IDS.hobbies}
@@ -83,102 +81,71 @@ function HobbiesComponent() {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: '-10%' }}
-          className="mt-12 grid items-start gap-5 md:grid-cols-3"
+          className="mt-12 grid items-stretch gap-5 md:grid-cols-3"
         >
           {hobbies.map((h) => {
             const isGaming = h.title.toLowerCase() === 'gaming'
             const isHomelab = h.title.toLowerCase() === 'home-lab & tinkering'
             const isCreative = h.title.toLowerCase() === 'creative builds'
-            const isExpandable = isGaming || isHomelab || isCreative
-            const isExpanded = expandedCard === h.title
 
             return (
             <motion.article
               key={h.title}
               variants={fadeSlide}
-              onClick={() => {
-                if (isExpandable) setExpandedCard((prev) => (prev === h.title ? null : h.title))
-              }}
-              onMouseEnter={() => {
-                if (isExpandable) setExpandedCard(h.title)
-              }}
-              onMouseLeave={() => {
-                setExpandedCard((prev) => (prev === h.title ? null : prev))
-              }}
-              onFocusCapture={() => {
-                if (isExpandable) setExpandedCard(h.title)
-              }}
-              onBlurCapture={() => {
-                setExpandedCard((prev) => (prev === h.title ? null : prev))
-              }}
-              tabIndex={isExpandable ? 0 : undefined}
               whileHover={{
                 y: -6,
                 boxShadow:
                   '0 28px 90px rgba(0,0,0,0.55), 0 0 0 1px rgb(var(--section-accent-rgb) / 0.26)',
               }}
-              className="glass self-start flex flex-col gap-4 rounded-3xl p-6 transition-colors duration-300"
+              className="glass flex h-full flex-col gap-4 rounded-3xl p-6 transition-colors duration-300"
             >
               <div className="flex h-11 w-11 items-center justify-center rounded-2xl border border-white/10 bg-white/5">
                 <Icon name={h.icon} />
               </div>
               <h3 className="text-lg font-semibold text-[var(--text-strong)]">{h.title}</h3>
               <p className="readable-copy text-sm leading-relaxed">{h.copy}</p>
-              {isExpandable && !isExpanded ? (
-                <span className="section-kicker text-xs font-medium opacity-75">Explore →</span>
-              ) : null}
 
-              <AnimatePresence initial={false}>
-                {(isGaming || isHomelab || isCreative) && isExpanded ? (
-                  <motion.div
-                    initial={{ opacity: 0, height: 0, y: 8 }}
-                    animate={{ opacity: 1, height: 'auto', y: 0 }}
-                    exit={{ opacity: 0, height: 0, y: 8 }}
-                    transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-                    className="overflow-hidden border-t border-white/10 pt-4"
-                  >
-                    {isGaming ? (
-                      <>
-                        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                          Favorite story mode games
-                        </p>
-                        <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                          {gamingStoryFavorites.join(' • ')}
-                        </p>
+              <div className="mt-auto border-t border-white/10 pt-4">
+                {isGaming ? (
+                  <>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                      Favorite story mode games
+                    </p>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                      {gamingStoryFavorites.join(' • ')}
+                    </p>
 
-                        <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                          FPS games
-                        </p>
-                        <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                          {gamingFpsFavorites.join(' • ')}
-                        </p>
-                      </>
-                    ) : null}
-
-                    {isHomelab ? (
-                      <>
-                        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                          What I run &amp; automate
-                        </p>
-                        <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                          {homelabFocusAreas.join(' • ')}
-                        </p>
-                      </>
-                    ) : null}
-
-                    {isCreative ? (
-                      <>
-                        <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
-                          Build directions I enjoy
-                        </p>
-                        <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
-                          {creativeBuildTypes.join(' • ')}
-                        </p>
-                      </>
-                    ) : null}
-                  </motion.div>
+                    <p className="mt-4 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                      FPS games
+                    </p>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                      {gamingFpsFavorites.join(' • ')}
+                    </p>
+                  </>
                 ) : null}
-              </AnimatePresence>
+
+                {isHomelab ? (
+                  <>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                      What I run &amp; automate
+                    </p>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                      {homelabFocusAreas.join(' • ')}
+                    </p>
+                  </>
+                ) : null}
+
+                {isCreative ? (
+                  <>
+                    <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[var(--section-accent-soft)]">
+                      Build directions I enjoy
+                    </p>
+                    <p className="mt-2 text-sm leading-relaxed text-[var(--text-soft)]">
+                      {creativeBuildTypes.join(' • ')}
+                    </p>
+                  </>
+                ) : null}
+              </div>
             </motion.article>
             )
           })}

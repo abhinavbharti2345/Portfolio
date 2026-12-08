@@ -126,10 +126,10 @@
     "semantic_hash": "f3abad1744028fea2f2cda3166c0989f"
   },
   "src/components/sections/Hobbies.jsx": {
-    "mtime": 1783672387.4268858,
-    "seen": 1796719230.3749437,
-    "ast_hash": "3ac8d4d376fec32a0c603383e4fd3493",
-    "semantic_hash": "3ac8d4d376fec32a0c603383e4fd3493"
+    "mtime": 1796720415.3384387,
+    "seen": 1796720419.5212913,
+    "ast_hash": "1e62a67050297e96ac1f490e108bd57f",
+    "semantic_hash": ""
   },
   "src/components/sections/Projects.jsx": {
     "mtime": 1796720167.9101915,
@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "src/lib/data.js": {
-    "mtime": 1796719492.0670426,
-    "seen": 1796719496.4315543,
-    "ast_hash": "4007ea27bfc4c91c4eca6146c0527544",
+    "mtime": 1796720415.2434354,
+    "seen": 1796720419.5213072,
+    "ast_hash": "9d712eeba42401df35fe636ce9545159",
     "semantic_hash": ""
   },
   "src/main.jsx": {

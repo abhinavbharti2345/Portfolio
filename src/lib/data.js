@@ -1,7 +1,7 @@
 export const aboutCopy = {
   headline: 'Curiosity-first builder, from pixels to infrastructure.',
   body: [
-    'I enjoy crafting frontend experiences that feel precise and effortless, but I am equally driven by what happens underneath. I love balancing UI/UX polish with backend logic so products are not just beautiful, but dependable and fast.',
+    'I enjoy crafting frontend experiences that feel precise and effortless, while engineering grounded AI systems and offline-first products underneath. I love balancing UI/UX polish with backend logic so applications are not just clean, but dependable and fast.',
     'Outside product work, I spend a lot of time building and tuning home server setups, running Minecraft servers, and automating backup workflows. I regularly experiment with Linux environments, CasaOS, Docker containers, and rclone to make systems cleaner, safer, and easier to manage.',
     'What keeps me motivated is deep exploration: understanding how systems fail, optimizing workflows, and then translating that learning into smoother interfaces and stronger architecture.',
   ],
@@ -12,6 +12,54 @@ export const aboutCopy = {
 }
 
 export const projects = [
+  {
+    id: 'pacewise',
+    name: 'PaceWise',
+    tagline: 'Offline-first student budget & daily pacing tracker',
+    description:
+      'Tracks daily safe-to-spend pacing, custom budget cycles with automatic surplus/deficit rollovers, shared IOUs, and multi-payer groups across Web and Android with Supabase RLS cloud sync.',
+    stack: ['React 19', 'TypeScript', 'Zustand', 'Supabase', 'Capacitor 8', 'Tailwind'],
+    liveUrl: '', // TODO: add live URL
+    repoUrl: 'https://github.com/abhinavbharti2345/PaceWise',
+    ctaLabel: 'Open Live App',
+    accent: 'from-sky-500/22 to-blue-500/10',
+  },
+  {
+    id: 'multimodal-rag',
+    name: 'MultiModel RAG',
+    tagline: 'Multimodal evidence pipeline for RAG-ready systems',
+    description:
+      'Ingests video, audio, images, and PDFs into structured, provenance-tracked evidence objects, links cross-modal relationships in a graph, and answers queries with cited multi-modal proof.',
+    stack: ['Python', 'FastAPI', 'Qdrant', 'Groq LLM', 'React', 'PostgreSQL'],
+    liveUrl: '', // TODO: add live URL
+    repoUrl: 'https://github.com/abhinavbharti2345/MultiModel_RAG',
+    ctaLabel: 'Open Live App',
+    accent: 'from-sky-500/22 to-cyan-500/10',
+  },
+  {
+    id: 'devtrace',
+    name: 'DevTrace',
+    tagline: 'Codebase intelligence & BlastRadius platform',
+    description:
+      'Combines deterministic TypeScript AST static analysis with grounded Gemini AI to map dependency DAGs, simulate change blast radius, pinpoint regression tests, and explore codebases in natural language.',
+    stack: ['TypeScript', 'React 19', 'Node.js', 'AST Parser', 'Google Gemini', 'Vitest'],
+    liveUrl: 'https://dev-trace-nine.vercel.app',
+    repoUrl: 'https://github.com/abhinavbharti2345/DevTrace',
+    ctaLabel: 'Open Live App',
+    accent: 'from-cyan-500/24 to-sky-500/12',
+  },
+  {
+    id: 'monsoonflow10',
+    name: 'MonsoonFlow-10',
+    tagline: 'Physics-aware climate digital twin & 3D multiverse',
+    description:
+      'A 1.30 MB (331.8K-param) neural weather model that simulates 10-day Indian monsoon rollouts and counterfactual "what-if" shocks in ~28 ms on CPU, paired with an interactive 2D Leaflet & 3D Three.js terrain UI.',
+    stack: ['PyTorch', 'FastAPI', 'React', 'Three.js', 'Leaflet', 'TypeScript'],
+    liveUrl: '', // TODO: add live URL
+    repoUrl: 'https://github.com/abhinavbharti2345/MonsoonFlow10',
+    ctaLabel: 'Open Live App',
+    accent: 'from-blue-500/20 to-sky-500/10',
+  },
   {
     id: 'synaptiq',
     name: 'Synaptiq',
@@ -44,17 +92,6 @@ export const projects = [
     }
   },
   {
-    id: 'cage-game',
-    name: 'Cage Game',
-    tagline: 'Collaborative 2D game experience',
-    description:
-      'A tight, arcade-inspired 2D game shaped by iteration and pair work. Focus on feel: responsive controls, readable motion, and punchy feedback.',
-    stack: ['JavaScript', 'Canvas API', 'Game loop', 'Collaboration'],
-    liveUrl: 'https://cage-game.vercel.app/',
-    ctaLabel: 'Open Game',
-    accent: 'from-cyan-500/24 to-sky-500/12',
-  },
-  {
     id: 'daily-motivation',
     name: 'Lumora',
     tagline: 'Daily quote website for focus and positivity',
@@ -70,34 +107,34 @@ export const projects = [
 export const techCategories = [
   {
     name: 'Frontend',
-    techs: ['React', 'TypeScript', 'JavaScript'],
+    techs: ['React', 'TypeScript', 'JavaScript', 'Tailwind', 'Zustand', 'Three.js'],
   },
   {
     name: 'Backend',
-    techs: ['Node.js', 'Express', 'Python', 'Java'],
+    techs: ['Node.js', 'Express', 'Python', 'FastAPI', 'Supabase', 'Java'],
   },
   {
     name: 'AI & Data',
-    techs: ['LLMs', 'AI Agents', 'PostgreSQL'],
+    techs: ['LLMs', 'AI Agents', 'RAG', 'PyTorch', 'Qdrant', 'PostgreSQL'],
   },
   {
-    name: 'Infrastructure',
-    techs: ['Docker', 'Linux', 'Self-hosting', 'Git'],
+    name: 'Infrastructure & Mobile',
+    techs: ['Docker', 'Linux', 'Self-hosting', 'Capacitor', 'Git'],
   },
 ]
 
 export const expertise = [
   {
     title: 'AI Engineering',
-    detail: 'Integrating multiple LLM providers, building intelligent agents, and crafting persistent AI memory workflows.',
+    detail: 'Building multimodal RAG pipelines with Qdrant, grounded AST-backed AI tooling, lightweight PyTorch models, and persistent agent memory.',
   },
   {
     title: 'Frontend Engineering',
-    detail: 'Designing responsive glassmorphic UIs with React and TypeScript, focusing on performance and calm interaction.',
+    detail: 'Crafting offline-first Web & Android apps with React, TypeScript, Zustand, and Capacitor, plus interactive 2D/3D visualizations with Three.js.',
   },
   {
     title: 'Backend & Infrastructure',
-    detail: 'Architecting scalable Node.js APIs, designing PostgreSQL schemas, and managing self-hosted Docker deployments.',
+    detail: 'Architecting Node.js and FastAPI services, PostgreSQL & Supabase RLS schemas, and self-hosted Docker deployments tuned for low latency.',
   },
 ]
 

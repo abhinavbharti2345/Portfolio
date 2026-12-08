@@ -1,0 +1,22 @@
+{
+  "0": "Projects.jsx",
+  "1": "devDependencies",
+  "2": "components/Hero.jsx",
+  "3": "dependencies",
+  "4": "App.jsx",
+  "5": "HeroBackdrop.jsx",
+  "6": "Contact.jsx",
+  "7": "package.json",
+  "8": "Skills.jsx",
+  "9": "GlowEffect.jsx",
+  "10": "useScroll.js",
+  "11": "eslint.config.js",
+  "12": "vite.config.js",
+  "13": "starfield.js",
+  "14": "Home.jsx",
+  "15": "Hobbies.jsx",
+  "16": "SKILL.md",
+  "17": "rules/graphify.md",
+  "18": "workflows/graphify.md",
+  "19": "README.md"
+}

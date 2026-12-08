@@ -1,0 +1,362 @@
+{
+  "communities": {
+    "0": [
+      "src_animations_motionvariants",
+      "src_animations_motionvariants_cardhover",
+      "src_animations_motionvariants_fadeslide",
+      "src_animations_motionvariants_modalbackdrop",
+      "src_animations_motionvariants_modalpanel",
+      "src_animations_motionvariants_staggercontainer",
+      "src_components_scrolltransition",
+      "src_components_scrolltransition_scrolltransition",
+      "src_components_scrolltransition_scrolltransitioncomponent",
+      "src_components_sections_about",
+      "src_components_sections_about_about",
+      "src_components_sections_about_aboutcomponent",
+      "src_components_sections_hobbies",
+      "src_components_sections_hobbies_creativebuildtypes",
+      "src_components_sections_hobbies_gamingfpsfavorites",
+      "src_components_sections_hobbies_gamingstoryfavorites",
+      "src_components_sections_hobbies_hobbies",
+      "src_components_sections_hobbies_hobbiescomponent",
+      "src_components_sections_hobbies_icon",
+      "src_components_sections_hobbies_uxfocusareas",
+      "src_components_sections_projects",
+      "src_components_sections_projects_memoprojectcard",
+      "src_components_sections_projects_projectcard",
+      "src_components_sections_projects_projects",
+      "src_components_sections_projects_projectscomponent",
+      "src_components_sections_skills",
+      "src_components_sections_skills_skills",
+      "src_components_sections_skills_skillscomponent",
+      "src_components_sections_skills_techcategory",
+      "src_components_ui_card",
+      "src_components_ui_card_card",
+      "src_components_ui_card_cardcomponent",
+      "src_components_ui_card_spring",
+      "src_lib_data",
+      "src_lib_data_aboutcopy",
+      "src_lib_data_expertise",
+      "src_lib_data_hobbies",
+      "src_lib_data_projects",
+      "src_lib_data_techcategories",
+      "src_pages_home",
+      "src_pages_home_homecomponent"
+    ],
+    "1": [
+      "eslint",
+      "eslint_js",
+      "eslint_plugin_react",
+      "eslint_plugin_react_hooks",
+      "eslint_plugin_react_refresh",
+      "globals",
+      "package_devdependencies",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_js",
+      "package_devdependencies_eslint_plugin_react",
+      "package_devdependencies_eslint_plugin_react_hooks",
+      "package_devdependencies_eslint_plugin_react_refresh",
+      "package_devdependencies_globals",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_vite",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_vite",
+      "package_devdependencies_vitejs_plugin_react",
+      "tailwindcss",
+      "tailwindcss_vite",
+      "types_react",
+      "types_react_dom",
+      "vite",
+      "vitejs_plugin_react"
+    ],
+    "2": [
+      "src_animations_disintegration",
+      "src_animations_disintegration_computecontainrect",
+      "src_animations_disintegration_disintegrationphase",
+      "src_animations_disintegration_particleoffset",
+      "src_animations_disintegration_sampleparticlesfromimage",
+      "src_animations_starfield",
+      "src_animations_starfield_clamp01",
+      "src_animations_starfield_fieldstarpoint",
+      "src_animations_starfield_flowstarpoint",
+      "src_animations_starfield_hash01",
+      "src_animations_starfield_smoothstep",
+      "src_components_particlecanvas",
+      "src_components_particlecanvas_particlecanvas",
+      "src_components_particlecanvas_particlecanvascomponent",
+      "src_components_starfieldcanvas",
+      "src_components_starfieldcanvas_drawstar",
+      "src_components_starfieldcanvas_starfieldcanvas",
+      "src_components_starfieldcanvas_starfieldcanvascomponent"
+    ],
+    "3": [
+      "framer_motion",
+      "gsap",
+      "lenis",
+      "package_dependencies",
+      "package_dependencies_framer_motion",
+      "package_dependencies_gsap",
+      "package_dependencies_lenis",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_react_three_drei",
+      "package_dependencies_react_three_fiber",
+      "package_dependencies_three",
+      "react",
+      "react_dom",
+      "react_three_drei",
+      "react_three_fiber",
+      "three"
+    ],
+    "4": [
+      "src_animations_gsapanimations",
+      "src_animations_gsapanimations_initparallaxlayers",
+      "src_animations_gsapanimations_initsectionreveal",
+      "src_app",
+      "src_app_app",
+      "src_components_layout_footer",
+      "src_components_layout_footer_footer",
+      "src_components_layout_footer_footercomponent",
+      "src_components_layout_navbar_navbar",
+      "src_components_spacebackground",
+      "src_components_spacebackground_spacebackground",
+      "src_components_spacebackground_spacebackgroundcomponent",
+      "src_hooks_usecursor",
+      "src_hooks_usecursor_getfinepointer",
+      "src_hooks_usecursor_usecursor",
+      "src_lib_constants_site",
+      "src_main"
+    ],
+    "5": [
+      "src_3d_cosmicstream",
+      "src_3d_cosmicstream_cosmicstream",
+      "src_3d_cosmicstream_hash01",
+      "src_3d_floatingelements",
+      "src_3d_floatingelements_floatingelements",
+      "src_3d_floatingelements_softorb",
+      "src_3d_herobackdrop",
+      "src_3d_herobackdrop_herobackdrop",
+      "src_3d_scene",
+      "src_3d_scene_scene",
+      "src_context_heroparallaxcontext",
+      "src_context_heroparallaxcontext_fallbackparallaxref",
+      "src_context_heroparallaxcontext_heroparallaxrefcontext",
+      "src_context_heroparallaxcontext_useheroparallaxref"
+    ],
+    "6": [
+      "src_components_layout_navbar",
+      "src_components_layout_navbar_links",
+      "src_components_layout_navbar_navbarcomponent",
+      "src_components_layout_navbar_navids",
+      "src_components_sections_contact",
+      "src_components_sections_contact_contact",
+      "src_components_sections_contact_contactcomponent",
+      "src_components_sections_contact_githubicon",
+      "src_components_sections_contact_linkedinicon",
+      "src_components_sections_contact_links",
+      "src_lib_constants",
+      "src_lib_constants_accent",
+      "src_lib_constants_section_ids",
+      "src_lib_constants_social"
+    ],
+    "7": [
+      "package",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_preview",
+      "package_type",
+      "package_version"
+    ],
+    "8": [
+      "src_components_hero",
+      "src_components_hero_hero",
+      "src_components_hero_particlecanvas",
+      "src_components_hero_scrollcue",
+      "src_components_sections_hero",
+      "src_components_ui_button",
+      "src_components_ui_button_button",
+      "src_components_ui_button_magneticspring"
+    ],
+    "9": [
+      "src_components_ui_gloweffect",
+      "src_components_ui_gloweffect_gloweffect",
+      "src_components_ui_gloweffect_gloweffectcomponent"
+    ],
+    "10": [
+      "src_hooks_usescroll",
+      "src_hooks_usescroll_usescrollprogress"
+    ],
+    "11": [
+      "eslint_config"
+    ],
+    "12": [
+      "vite_config"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07926829268292683,
+    "1": 0.08,
+    "2": 0.27450980392156865,
+    "3": 0.11764705882352941,
+    "4": 0.19117647058823528,
+    "5": 0.24175824175824176,
+    "6": 0.17582417582417584,
+    "7": 0.2,
+    "8": 0.32142857142857145,
+    "9": 0.6666666666666666,
+    "10": 1.0,
+    "11": 1.0,
+    "12": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_lib_constants_section_ids",
+      "label": "SECTION_IDS",
+      "degree": 8
+    },
+    {
+      "id": "src_components_particlecanvas_particlecanvascomponent",
+      "label": "ParticleCanvasComponent()",
+      "degree": 7
+    },
+    {
+      "id": "src_animations_starfield_clamp01",
+      "label": "clamp01()",
+      "degree": 6
+    },
+    {
+      "id": "package_scripts",
+      "label": "scripts",
+      "degree": 5
+    },
+    {
+      "id": "src_app_app",
+      "label": "App()",
+      "degree": 5
+    },
+    {
+      "id": "src_animations_motionvariants_fadeslide",
+      "label": "fadeSlide",
+      "degree": 5
+    },
+    {
+      "id": "src_animations_motionvariants_staggercontainer",
+      "label": "staggerContainer",
+      "degree": 5
+    },
+    {
+      "id": "src_animations_starfield_hash01",
+      "label": "hash01()",
+      "degree": 5
+    },
+    {
+      "id": "src_animations_starfield_smoothstep",
+      "label": "smoothstep()",
+      "degree": 5
+    },
+    {
+      "id": "src_components_starfieldcanvas_starfieldcanvascomponent",
+      "label": "StarfieldCanvasComponent()",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "CosmicStream()",
+      "target": "useHeroParallaxRef()",
+      "source_files": [
+        "src/3d/CosmicStream.jsx",
+        "src/context/HeroParallaxContext.jsx"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "FloatingElements()",
+      "target": "useHeroParallaxRef()",
+      "source_files": [
+        "src/3d/FloatingElements.jsx",
+        "src/context/HeroParallaxContext.jsx"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "App()",
+      "target": "initParallaxLayers()",
+      "source_files": [
+        "src/App.jsx",
+        "src/animations/gsapAnimations.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "App()",
+      "target": "initSectionReveal()",
+      "source_files": [
+        "src/App.jsx",
+        "src/animations/gsapAnimations.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "App()",
+      "target": "useCursor()",
+      "source_files": [
+        "src/App.jsx",
+        "src/hooks/useCursor.js"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `devDependencies` connect `devDependencies` to `package.json`?",
+      "why": "High betweenness centrality (0.063) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `dependencies` connect `dependencies` to `package.json`?",
+      "why": "High betweenness centrality (0.047) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `SECTION_IDS` connect `Contact.jsx` to `Hero.jsx`, `Home.jsx`?",
+      "why": "High betweenness centrality (0.035) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `name`, `private`, `version` to the rest of the system?",
+      "why": "46 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Home.jsx` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07926829268292683 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `devDependencies` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `dependencies` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11764705882352941 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

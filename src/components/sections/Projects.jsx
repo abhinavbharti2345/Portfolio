@@ -80,13 +80,13 @@ function ProjectsComponent() {
             Projects with depth
           </h2>
           <p className="readable-copy mt-4 text-base">
-            Product-minded builds—glass layers, motion, and calm hierarchy. Tap a card to expand.
+            Full-stack AI systems, developer tooling, and offline-first products—from AST analysis to 3D terrain twins. Tap a card to explore.
           </p>
         </div>
 
         <div className="perspective-[1400px] mt-14 grid gap-6 sm:grid-cols-2 lg:mt-16 lg:grid-cols-2">
           {list.map((p) => (
-            <MemoProjectCard key={p.id} project={p} onOpen={setActive} featured={p.id === 'synaptiq'} />
+            <MemoProjectCard key={p.id} project={p} onOpen={setActive} />
           ))}
         </div>
       </div>
@@ -134,22 +134,28 @@ function ProjectsComponent() {
                   <div className="mt-8 space-y-8 text-sm leading-relaxed text-zinc-200">
                     <p className="text-[15px] leading-relaxed text-zinc-300">{active.description}</p>
                     
-                    <div className="space-y-4">
-                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Core Features</h4>
-                      <ul className="list-disc pl-5 space-y-2 text-[15px] text-zinc-300 marker:text-zinc-600">
-                        {active.extendedDetails.features.map(f => <li key={f}>{f}</li>)}
-                      </ul>
-                    </div>
-                    
-                    <div className="space-y-4 pt-2">
-                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Architecture</h4>
-                      <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.architecture}</p>
-                    </div>
+                    {active.extendedDetails.features?.length ? (
+                      <div className="space-y-4">
+                        <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Core Features</h4>
+                        <ul className="list-disc pl-5 space-y-2 text-[15px] text-zinc-300 marker:text-zinc-600">
+                          {active.extendedDetails.features.map(f => <li key={f}>{f}</li>)}
+                        </ul>
+                      </div>
+                    ) : null}
 
-                    <div className="space-y-4 pt-2">
-                      <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">AI Integration</h4>
-                      <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.ai}</p>
-                    </div>
+                    {active.extendedDetails.architecture ? (
+                      <div className="space-y-4 pt-2">
+                        <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">Architecture</h4>
+                        <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.architecture}</p>
+                      </div>
+                    ) : null}
+
+                    {active.extendedDetails.ai ? (
+                      <div className="space-y-4 pt-2">
+                        <h4 className="text-zinc-100 font-semibold tracking-wider text-[11px] uppercase opacity-80">AI Integration</h4>
+                        <p className="text-[15px] text-zinc-300 leading-relaxed">{active.extendedDetails.ai}</p>
+                      </div>
+                    ) : null}
 
                     {active.extendedDetails.highlights && (
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-4 pb-2">
@@ -176,15 +182,29 @@ function ProjectsComponent() {
                     </span>
                   ))}
                 </div>
-                {active.liveUrl ? (
-                  <a
-                    href={active.liveUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-8 inline-flex items-center rounded-full border border-white/12 bg-white/6 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[var(--text-strong)] transition duration-300 hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:bg-[rgb(var(--section-accent-rgb)/0.14)] hover:shadow-[0_0_20px_rgb(var(--section-accent-rgb)/0.2)]"
-                  >
-                    {active.ctaLabel || 'Open Live Site'}
-                  </a>
+                {(active.liveUrl || active.repoUrl) ? (
+                  <div className="mt-8 flex flex-wrap gap-3">
+                    {active.liveUrl ? (
+                      <a
+                        href={active.liveUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center rounded-full border border-white/12 bg-white/6 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-[var(--text-strong)] transition duration-300 hover:border-[rgb(var(--section-accent-rgb)/0.55)] hover:bg-[rgb(var(--section-accent-rgb)/0.14)] hover:shadow-[0_0_20px_rgb(var(--section-accent-rgb)/0.2)]"
+                      >
+                        {active.ctaLabel || 'Open Live Site'}
+                      </a>
+                    ) : null}
+                    {active.repoUrl ? (
+                      <a
+                        href={active.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center rounded-full border border-white/12 bg-white/4 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.16em] text-zinc-300 transition duration-300 hover:border-white/25 hover:bg-white/10 hover:text-white"
+                      >
+                        View on GitHub →
+                      </a>
+                    ) : null}
+                  </div>
                 ) : null}
               </div>
             </motion.div>

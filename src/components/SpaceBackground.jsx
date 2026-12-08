@@ -40,7 +40,7 @@ function SpaceBackgroundComponent() {
     }
 
     const draw = () => {
-      ctx.fillStyle = '#0b0f1a'
+      ctx.fillStyle = '#050506'
       ctx.fillRect(0, 0, width, height)
 
       ctx.fillStyle = 'rgba(244,234,224,0.85)'

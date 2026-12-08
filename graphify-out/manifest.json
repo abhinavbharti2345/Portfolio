@@ -60,10 +60,10 @@
     "semantic_hash": "7ac91c2b9b0cabbcc4585ff1abfc89c8"
   },
   "src/animations/starfield.js": {
-    "mtime": 1783672387.4121227,
-    "seen": 1796719230.3749323,
-    "ast_hash": "dd23c7310e7c3d50f6dd7df2505f3d72",
-    "semantic_hash": "dd23c7310e7c3d50f6dd7df2505f3d72"
+    "mtime": 1796720234.7377167,
+    "seen": 1796720238.9516087,
+    "ast_hash": "07c39f6a4fe56b18d30fae4c2aed1012",
+    "semantic_hash": ""
   },
   "src/components/Hero.jsx": {
     "mtime": 1783672387.4163692,
@@ -84,16 +84,16 @@
     "semantic_hash": "dfe87a8848386937d601022babc656ae"
   },
   "src/components/SpaceBackground.jsx": {
-    "mtime": 1783672387.4163692,
-    "seen": 1796719230.3749363,
-    "ast_hash": "f7df8e177f1850686c47481af039a678",
-    "semantic_hash": "f7df8e177f1850686c47481af039a678"
+    "mtime": 1796720234.6358683,
+    "seen": 1796720238.9516163,
+    "ast_hash": "fa7ba4f246fc8eb78b7f2230069a400a",
+    "semantic_hash": ""
   },
   "src/components/StarfieldCanvas.jsx": {
-    "mtime": 1783672387.424034,
-    "seen": 1796719230.3749375,
-    "ast_hash": "765a56648ac8e6783ec67abbb6d9b456",
-    "semantic_hash": "765a56648ac8e6783ec67abbb6d9b456"
+    "mtime": 1796720234.8346932,
+    "seen": 1796720238.951618,
+    "ast_hash": "a2c38021dad61f4037d66438345d1a31",
+    "semantic_hash": ""
   },
   "src/components/layout/Footer.jsx": {
     "mtime": 1783672387.4250371,

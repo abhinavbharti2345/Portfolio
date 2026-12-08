@@ -1,5 +1,5 @@
 /** Deep space base (hero background). */
-export const HERO_SPACE_BG = '#05070d'
+export const HERO_SPACE_BG = '#050506'
 
 /** Deterministic pseudo-random in [0, 1). */
 export function hash01(i, seed = 0) {

@@ -76,9 +76,9 @@ function StarfieldCanvasComponent({ className = '', progressRef, mouseRef }) {
         h * 0.5,
         Math.max(w, h) * 0.55,
       )
-      ng.addColorStop(0, `rgba(55,65,120,${0.035 + pr * 0.025})`)
-      ng.addColorStop(0.45, `rgba(30,40,80,${0.02 + pr * 0.015})`)
-      ng.addColorStop(1, 'rgba(5,7,13,0)')
+      ng.addColorStop(0, `rgba(255,255,255,${0.015 + pr * 0.01})`)
+      ng.addColorStop(0.45, `rgba(255,255,255,${0.006 + pr * 0.005})`)
+      ng.addColorStop(1, 'rgba(5,5,6,0)')
       ctx.fillStyle = ng
       ctx.fillRect(0, 0, w, h)
 

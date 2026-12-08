@@ -52,10 +52,12 @@
     scroll-behavior: auto;
     scroll-padding-top: 6rem;
     scroll-snap-type: none;
+    overflow-x: clip;
   }
 
   body {
-    @apply overflow-x-hidden text-zinc-100 antialiased font-[family-name:var(--font-display)];
+    @apply text-zinc-100 antialiased font-[family-name:var(--font-display)];
+    overflow-x: clip;
     background: var(--bg-0);
     color: var(--text-strong);
     cursor: none;

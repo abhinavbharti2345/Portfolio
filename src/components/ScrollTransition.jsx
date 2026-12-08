@@ -24,8 +24,8 @@ function ScrollTransitionComponent({ heroSectionRef, children }) {
     const st = ScrollTrigger.create({
       trigger: hero,
       start: 'top top',
-      end: '+=135%',
-      scrub: 0.9,
+      end: '+=42%',
+      scrub: 0.45,
         onUpdate(self) {
         const p = self.progress
         const t = gsap.utils.clamp(0, 1, (p - 0.34) / 0.44)

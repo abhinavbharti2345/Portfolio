@@ -75,9 +75,9 @@ export const Hero = memo(
         ScrollTrigger.create({
           trigger: root,
           start: 'top top',
-          end: '+=135%',
+          end: '+=42%',
           pin: true,
-          scrub: 0.9,
+          scrub: 0.45,
           anticipatePin: 1,
           onUpdate(self) {
             const p = self.progress

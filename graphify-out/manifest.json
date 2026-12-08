@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "src/components/Hero.jsx": {
-    "mtime": 1796724116.9604468,
-    "seen": 1796724121.0662026,
-    "ast_hash": "1907a8b0b5cf9e68f87e6e79917a340c",
+    "mtime": 1796724311.769442,
+    "seen": 1796724315.5744393,
+    "ast_hash": "337d3d09aed25ac11cc6b6b6e947f36d",
     "semantic_hash": ""
   },
   "src/components/ParticleCanvas.jsx": {
@@ -78,9 +78,9 @@
     "semantic_hash": "68b134186b9997b6ad8ae05f3842e7e9"
   },
   "src/components/ScrollTransition.jsx": {
-    "mtime": 1796723023.8284757,
-    "seen": 1796723028.8673787,
-    "ast_hash": "db3c920f2a5749017a611c864dfa67ca",
+    "mtime": 1796724311.8616934,
+    "seen": 1796724315.5744433,
+    "ast_hash": "66de01cc33963587b94c31b18885a949",
     "semantic_hash": ""
   },
   "src/components/SpaceBackground.jsx": {

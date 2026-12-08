@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Abhinav Bharti',
   dob: 'Dec 2006',
-  title: 'Full Stack Developer • UI/UX Focused',
+  title: 'Full-Stack AI Engineer • Systems & UI/UX',
 }
 
 export const SOCIAL = {

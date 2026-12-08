@@ -28,9 +28,9 @@ function ContactComponent() {
   return (
     <section
       id={SECTION_IDS.contact}
-      className="theme-contact relative px-4 py-[var(--spacing-section)] sm:px-8"
+      className="theme-contact relative flex min-h-[calc(100svh-6rem)] items-center px-4 py-[var(--spacing-section)] sm:px-8"
     >
-      <div className="mx-auto max-w-6xl">
+      <div className="mx-auto w-full max-w-6xl">
         <motion.div
           data-reveal
           variants={staggerContainer}

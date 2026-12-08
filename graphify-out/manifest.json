@@ -114,10 +114,10 @@
     "semantic_hash": "44fa74aeb34a120495f8963e3bb94de7"
   },
   "src/components/sections/Contact.jsx": {
-    "mtime": 1783672387.4258676,
-    "seen": 1796719230.3749416,
-    "ast_hash": "a53b4a70e97e9ff42b539606c06823b8",
-    "semantic_hash": "a53b4a70e97e9ff42b539606c06823b8"
+    "mtime": 1796720296.8333466,
+    "seen": 1796720300.9219913,
+    "ast_hash": "23143b7b8e89431936d6ad6855ac54c6",
+    "semantic_hash": ""
   },
   "src/components/sections/Hero.jsx": {
     "mtime": 1783672387.4258676,

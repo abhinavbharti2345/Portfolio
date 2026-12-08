@@ -96,10 +96,16 @@ export const Hero = memo(
             }
 
             if (imgRef.current) {
-              const op = 1 - smoothstep(0.2, 0.48, p)
+              const imgOp = 1 - smoothstep(0.15, 0.45, p)
               gsap.set(imgRef.current, {
-                opacity: op,
-                filter: `blur(${p * 4}px)`,
+                opacity: imgOp,
+              })
+            }
+
+            if (portraitWrapRef.current) {
+              const wrapOp = 1 - smoothstep(0.45, 0.78, p)
+              gsap.set(portraitWrapRef.current, {
+                autoAlpha: wrapOp,
               })
             }
           },
